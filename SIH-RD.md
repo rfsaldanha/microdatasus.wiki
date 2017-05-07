@@ -49,9 +49,17 @@ O formato do campo foi alterado para dd-mm-aaaa.
 
 O código do diagnóstico secundário é apresentado como 0000 para AIHs emitidas a partir de janeiro de 2015. Nestes casos, o valor 0000 foi trocado para NA.
 
-# Idade (IDADE)
+## Idade (IDADE)
 
 Os códigos foram extraídos de MANUALAUDITSP, página 90. 
+
+## Método contraceptivo (CONTRACEP1 e CONTRACEP2)
+
+Os códigos foram extraídos de DISSERANDREIA, página 67. 
+
+## Vínculo com a previdência (VINCPREV)
+
+Os códigos foram extraídos de DISSERANDREIA, página 67. 
 
 ## Outros procedimentos
 
