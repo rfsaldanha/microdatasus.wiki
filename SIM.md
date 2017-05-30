@@ -4,7 +4,7 @@ Segue abaixo os procedimentos de pré-processamento realizados pelo pacote para 
 
 Os procedimentos seguem os arquivos de definição CNV disponibilizados pelo DataSUS. Exceções são explicadas quando necessário. 
 
-Como padrão, todos os campos preenchidos como "Não informado" são tratados como NA.
+**Como padrão, todos os campos preenchidos como "Não informado" ou "Ignorado" são tratados como NA.**
 
 ## TIPOBITO
 * Referência: TIPOBITO.CNV
