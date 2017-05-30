@@ -36,7 +36,7 @@ Como padrão, todos os campos preenchidos como "Não informado" são tratados co
 * 2 : Feminino
 
 ## RACACOR
-* Referência: RACACOR
+* Referência: RACACOR.CNV
 * Tipo: fator
 * 0, 6, 7, 8, 9 : NA
 * 1 : Branca
