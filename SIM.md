@@ -44,3 +44,13 @@ Os procedimentos seguem os arquivos de definição CNV disponibilizados pelo Dat
 * 3 : Amarela
 * 4 : Parda
 * 5 : Indígena
+
+## ESTCIV
+* Referência: ESTCIV.CNV
+* Tipo: fator
+* 0, 6, 7, 8, 9 : NA
+* 1 : Solteiro
+* 2 : Casado
+* 3 : Viúvo
+* 4 : Separado judicialmente
+* 5 : União consensual
