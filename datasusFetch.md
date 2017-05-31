@@ -1,6 +1,6 @@
 ## Objetivo
 
-A função `datasusFetch` é responsável pelo download de dados do site do DataSUS. 
+A função `datasusFetch` é responsável pelo download de dados do site do DataSUS para um `data.frame` no R.
 
 ## Exemplo de uso
 
@@ -49,3 +49,8 @@ A função aceita os seguintes argumentos:
 * Obrigatório. Por padrão utiliza `sistema = "SIM-DO"`.
 * Aceita: SIM-DO, SIM-DOFET, SIM-DOEXT, SIM-DOINF, SIM-DOMAT, SINASC, SIH-RD, SIH-RJ, SIH-SP, SIH-ER, CNES-LT, CNES-ST, CNES-DC, CNES-EQ, CNES-SR, CNES-HB, CNES-PF, CNES-EP, CNES-RC, CNES-IN, CNES-EE, CNES-EF, CNES-GM.
 * Acompanhe a inclusão de mais sistemas neste [link](https://github.com/rfsaldanha/downloadDataSUS/projects/1).
+
+## Detalhes
+* Para a utilização desta função é necessário que o computador esteja conectado à Internet e que o site FTP do DataSUS esteja funcionando corretamente.
+* Esta função baixa os arquivos DBC do site do DataSUS para uma pasta temporária e os lê através do pacote `read.dbc`.
+* Após o download, os arquivos DBC são apagados do computador, restando apenas o `data.frame` de descarga especificado no R.
