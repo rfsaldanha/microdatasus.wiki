@@ -92,17 +92,66 @@ Os procedimentos seguem os arquivos de definição CNV disponibilizados pelo Dat
 * Nota: código de 6 caracteres (sem dígito verificador)
 
 ## COMUNSVOIM
-* Nome: Código do município de residência
-* Tipo: numérico
-* Nota: código de 6 caracteres (sem dígito verificador)
+* Nome: *variável desconhecida*
+* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
+* Tipo: fator
 
 ## DTRECORIG
-* Nome: Código do município de residência
-* Tipo: numérico
-* Nota: código de 6 caracteres (sem dígito verificador)
+* Nome: *variável desconhecida*
+* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
+* Tipo: fator
 
 ## DTRECORIGA
-* Nome: Código do município de residência
+* Nome: *variável desconhecida*
+* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
+* Tipo: fator
+
+## DTREGCART
+* Nome: *variável desconhecida*
+* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
+* Tipo: fator
+
+## NUMREGCART
+* Nome: *variável desconhecida*
+* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
+* Tipo: fator
+
+## SEMAGESTAC
+* Nome: *variável desconhecida*
+* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
+* Tipo: fator
+
+## SERIESCFAL
+* Nome: *variável desconhecida*
+* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
+* Tipo: fator
+
+## SERIESCMAE
+* Nome: *variável desconhecida*
+* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
+* Tipo: fator
+
+## TPMORTEOCO
+* Nome: *variável desconhecida*
+* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
+* Tipo: fator
+
+## DTCONINV
+* Nome: *variável desconhecida*
+* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
+* Tipo: fator
+
+## ALTCAUSA
+* Nome: *variável desconhecida*
+* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
+* Tipo: fator
+
+## CODCART
+* Nome: Código do cartório
+* Tipo: string
+
+## CODMUNCART
+* Nome: Código do cartório
 * Tipo: numérico
 * Nota: código de 6 caracteres (sem dígito verificador)
 
@@ -266,8 +315,6 @@ Os procedimentos seguem os arquivos de definição CNV disponibilizados pelo Dat
 * Nome: Linha A do atestado de óbito
 * Tipo: fator
 
-## CB_PRE
-* Nome: **
 ## LINHAB
 * Nome: Linha A do atestado de óbito
 * Tipo: fator
@@ -359,6 +406,16 @@ Os procedimentos seguem os arquivos de definição CNV disponibilizados pelo Dat
 * Tipo: fator
 
 ## STDONOVA
+* Nome: *variável desconhecida*
+* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
+* Tipo: fator
+
+## DIFDATA
+* Nome: *variável desconhecida*
+* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
+* Tipo: fator
+
+## DTCONCASO
 * Nome: *variável desconhecida*
 * Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
 * Tipo: fator
@@ -476,6 +533,90 @@ Os procedimentos seguem os arquivos de definição CNV disponibilizados pelo Dat
 * Tipo: fator
 
 ## CAUSAMAT
+* Nome: *variável desconhecida*
+* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
+* Tipo: fator
+
+## ATESTADO
+* Nome: *variável desconhecida*
+* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
+* Tipo: fator
+
+## CODIFICADO
+* Nome: *variável desconhecida*
+* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
+* Tipo: fator
+
+## CODMUNNATU
+* Nome: *variável desconhecida*
+* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
+* Tipo: fator
+
+## CRM
+* Nome: Número do CRM do médico responsável pela declaração de óbito
+* Tipo: fator
+
+## ESCFALAGR1
+* Nome: *variável desconhecida*
+* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
+* Tipo: fator
+
+## ESCMAEAGR1
+* Nome: *variável desconhecida*
+* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
+* Tipo: fator
+
+## ESTABDESCR
+* Nome: *variável desconhecida*
+* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
+* Tipo: fator
+
+## FONTES
+* Nome: *variável desconhecida*
+* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
+* Tipo: fator
+
+## FONTESINF
+* Nome: *variável desconhecida*
+* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
+* Tipo: fator
+
+## NUDIASINF
+* Nome: *variável desconhecida*
+* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
+* Tipo: fator
+
+## NUDIASOBCO
+* Nome: *variável desconhecida*
+* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
+* Tipo: fator
+
+## NUMEROLOTE
+* Nome: *variável desconhecida*
+* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
+* Tipo: fator
+
+## STCODIFICA
+* Nome: *variável desconhecida*
+* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
+* Tipo: fator
+
+## TPNIVELINV
+* Nome: *variável desconhecida*
+* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
+* Tipo: fator
+
+## TPRESGINFO
+* Nome: *variável desconhecida*
+* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
+* Tipo: fator
+
+## VERSAOSCB
+* Nome: *variável desconhecida*
+* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
+* Tipo: fator
+
+## VERSAOSIST
 * Nome: *variável desconhecida*
 * Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
 * Tipo: fator
