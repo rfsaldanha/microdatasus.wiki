@@ -25,5 +25,5 @@ A função aceita os seguintes argumentos:
 * Acompanhe o acréscimo de novos sistemas no [link](https://github.com/rfsaldanha/downloadDataSUS/projects/2)
 
 ### dadosMunRes
-* Opcional.
+* Opcional. Toma como padrão `dadosMunRes = TRUE`.
 * Acrescenta ao `data.frame` informações sobre o município de residência, como nome completo, latitude e longitude.
