@@ -110,7 +110,7 @@ Os procedimentos seguem os arquivos de definição CNV disponibilizados pelo Dat
 ## IDADEMAE
 * Nome: Idade da mãe
 * Tipo: numérica
-* Nota: o arquivo de referência `IDADEMAE.CNV` estabele-se a criação de faixas etárias. Optou-se por manter a idade da mãe em sua medida original.
+* Nota: o arquivo de referência `IDADEMAE.CNV` estabelece a criação de faixas etárias. Optou-se por manter a observação em sua medida original.
 * 0 : NA
 
 ## ESCMAE
@@ -177,8 +177,22 @@ Os procedimentos seguem os arquivos de definição CNV disponibilizados pelo Dat
 * Nome: Óbito no parto
 * Referência: OBITOPARTO.CNV
 * Tipo: fator
+* Nota: Os códigos 0, 5, 6, 7, 8 e 9 são atribuidos como "Erro" no arquivo `OBITOPARTO.CNV`, Optou-se por considerá-los como NA.
 * 0, 4, 5, 6 ,7 ,8 ,9 : NA
 * 1 : Antes
 * 2 : Durante
 * 3 : Depois
-* Nota: Os códigos 0, 5, 6, 7, 8 e 9 são atribuidos como "Erro" no arquivo `OBITOPARTO.CNV`., Optou-se por considerá-los como NA.
+
+## PESO
+* Nome: Peso
+* Tipo: numérica
+* Nota: o arquivo de referência `PESO.CNV` estabelece a criação de faixas de peso. Optou-se por manter a observação em sua medida original.
+* 0 : NA
+
+# OBITOGRAV
+* Nome: Óbito na gravidez
+* Referência: OBITOGRAV.CNV
+* Tipo: fator
+* 3, 4, 5, 6, 7, 8, 9 : NA
+* 1 : Sim
+* 2 : Não
