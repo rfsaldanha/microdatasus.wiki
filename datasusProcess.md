@@ -11,7 +11,7 @@ dados <- datasusProcess(dados, "SIM-DO")
 ## Argumentos
 
 A função aceita os seguintes argumentos:
-* `data` : 
+* `data` : `data.frame` criado pelo função `datasusFetch`.
 * `sistema` :  Sistema de informações
 * `dadosMunRes`: Dados do município de residência
 
