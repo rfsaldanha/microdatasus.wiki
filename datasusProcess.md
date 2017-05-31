@@ -25,6 +25,9 @@ A função aceita os seguintes argumentos:
 * Aceita: SIM-DO, SIM-DOFET, SIM-DOEXT, SIM-DOINF, SIM-DOMAT
 * Acompanhe o acréscimo de novos sistemas no [link](https://github.com/rfsaldanha/downloadDataSUS/projects/2)
 
+## Detalhes
+* Leia as páginas de convenções do sistema para conhecer as variáveis e saber como elas foram pré-processadas.
+
 ### dadosMunRes
 * Opcional. Toma como padrão `dadosMunRes = TRUE`.
 * Acrescenta ao `data.frame` informações sobre o município de residência, como nome completo, latitude e longitude.
