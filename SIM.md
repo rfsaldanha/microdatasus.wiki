@@ -119,7 +119,7 @@ Os procedimentos seguem os arquivos de definição CNV disponibilizados pelo Dat
 * Tipo: fator
 * 0, 6, 7, 9, A : NA
 * 1 : Nenhuma
-* 2: 1 a 3 anos
+* 2 : 1 a 3 anos
 * 3 : 4 a 7 anos
 * 4 : 8 a 11 anos
 * 5 : 12 e mais
@@ -141,3 +141,34 @@ Os procedimentos seguem os arquivos de definição CNV disponibilizados pelo Dat
 * Nome: Quantidade de filhos mortos
 * Tipo: numérica
 
+## GRAVIDEZ
+* Nome: Gravidez
+* Referência: GRAVIDEZ.CNV
+* Tipo: fator
+* 9 : NA
+* 1 : Única
+* 2 : Dupla
+* 3 : Tríplice e mais
+
+## GESTACAO
+* Nome: Gestação
+* Referência: GESTACAO.CNV
+* Tipo: fator
+* 0, 9 : NA
+* A : 21 a 27 semanas
+* 1 : Menos de 22 semanas
+* 2 : 22 a 27 semanas
+* 3 : 28 a 31 semanas
+* 4 : 32 a 36 semanas
+* 5 : 37 a 41 semanas
+* 6 : 42 semanas e mais
+* 7 : 28 semanas e mais
+* 8 : 28 a 36 semanas
+
+## PARTO
+* Nome: Parto
+* Referência: PARTO.CNV
+* Tipo: fator
+* 0, 3, 4, 5, 6 ,7 ,8 ,9 : NA
+* 1 : Vaginal
+* 2 : Cesáreo
