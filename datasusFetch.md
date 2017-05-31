@@ -8,6 +8,7 @@ A função `datasusFetch` é responsável pelo download de dados do site do Data
 dados <- datasusFetch(anoIni = 2010, anoFim = 2010, uf = "DF", sistema = "SIM-DO")
 dados <- datasusFetch(anoIni = 2010, anoFim = 2011, uf = "CE", sistema = "SIM-DOFET")
 dados <- datasusFetch(anoIni = 2011, anoFim = 2013, uf = "all", sistema = "SIM-DOINF")
+dados <- datasusFetch(anoIni = 2013, anoFim = 2014, uf = "RJ", sistema = "SIM-DO", vars = c("SEXO", "CAUSABAS"))
 ```
 
 ## Argumentos
@@ -19,6 +20,7 @@ A função aceita os seguintes argumentos:
 * `mesFim` : Mês final.
 * `uf` : Unidade Federativa.
 * `sistema` : Sistema de informações.
+* `vars` :  Variáveis de interesse.
 
 ### anoIni
 * Obrigatório.
@@ -52,7 +54,12 @@ A função aceita os seguintes argumentos:
 * Aceita: SIM-DO, SIM-DOFET, SIM-DOEXT, SIM-DOINF, SIM-DOMAT, SINASC, SIH-RD, SIH-RJ, SIH-SP, SIH-ER, CNES-LT, CNES-ST, CNES-DC, CNES-EQ, CNES-SR, CNES-HB, CNES-PF, CNES-EP, CNES-RC, CNES-IN, CNES-EE, CNES-EF, CNES-GM.
 * Acompanhe a inclusão de mais sistemas neste [link](https://github.com/rfsaldanha/downloadDataSUS/projects/1).
 
+### vars
+* Opcional. Como padrão, mantém todas as variáveis do banco.
+* Para especificar as variáveis de interesse, informe um vetor. Exemplo: `vars = c("SEXO", "CAUSABAS")`.
+
 ## Detalhes
 * Para a utilização desta função é necessário que o computador esteja conectado à Internet e que o site FTP do DataSUS esteja funcionando corretamente.
 * Esta função baixa os arquivos DBC do site do DataSUS para uma pasta temporária e os lê através do pacote `read.dbc`.
 * Após o download, os arquivos DBC são apagados do computador, restando apenas o `data.frame` de descarga especificado no R.
+* Alguns sistemas de informação apresentam variáveis diferentes no decorrer dos anos. Ao realizar o download de dados nestes períodos, a função `datasusFetch` acrescenta as variáveis novas preenchendo automaticamente com `NA` os registros de anos em que ela não existia através da função `plyr::rbind.fill`.
