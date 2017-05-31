@@ -205,3 +205,85 @@ Os procedimentos seguem os arquivos de definição CNV disponibilizados pelo Dat
 * 1 : De 0 a 42 dias
 * 2 : De 43 dias a 1 ano
 * 3 : Não
+
+## ASSISTMED
+* Nome: Assistência médica
+* Referência: ASSISTMED.CNV
+* Tipo: fator
+* 9 : NA
+* 1 : Sim
+* 2 : Não
+
+## EXAME
+* Nome: Exame
+* Referência: EXAME.CNV
+* Tipo: fator
+* 9 : NA
+* 1 : Sim
+* 2 : Não
+
+## CIRURGIA
+* Nome: Cirurgia
+* Referência: CIRURGIA.CNV
+* Tipo: fator
+* 9 : NA
+* 1 : Sim
+* 2 : Não
+
+## NECROPSIA
+* Nome: Necropsia
+* Referência: NECROPS.CNV
+* 9 : NA
+* 1 : Sim
+* 2 : Não
+
+## CAUSABAS
+* Nome: Causa básica do óbito
+* Tipo: fator
+* Nota: Código CID-10
+
+## LINHAA
+* Nome: Linha A do atestado de óbito
+* Tipo: fator
+
+## LINHAB
+* Nome: Linha A do atestado de óbito
+* Tipo: fator
+
+## LINHAC
+* Nome: Linha A do atestado de óbito
+* Tipo: fator
+
+## LINHAD
+* Nome: Linha A do atestado de óbito
+* Tipo: fator
+
+## LINHAII
+* Nome: Linha II do atestado de óbito
+* Tipo: fator
+
+## CIRCOBITO
+* Nome: Circunstância do óbito
+* Referência: TIPOVIOL.CNV
+* Tipo: fator
+* 0, 5, 6, 7, 8, 9 : NA
+* 1 : Acidente
+* 2 : Suicídio
+* 3 : Homicídio
+* 4 : Outro
+
+## ACIDTRAB
+* Nome: Acidente de trabalho
+* Referência: ACIDTRAB.CNV
+* 9 : NA
+* 1 : Sim
+* 2 : Não
+
+## FONTE
+* Nome: Fonte da informação
+* Referência: FONTINFO.CNV
+* 9 : NA
+* 1 : Boletim de Ocorrência
+* 2 : Hospital
+* 3 : Família
+* 4 : Outro
