@@ -2,10 +2,10 @@
 
 A função `datasusFetch` é responsável pelo download de dados do site do DataSUS. 
 
-## Utilização básica
+## Exemplo de uso
 
 ```r
-dados <- datasusFetch(anoIni = 2013, anoFim = 2014, uf = "RJ", sistema = "SIM-DO")
+dados <- datasusFetch(anoIni = 2010, anoFim = 2011, uf = "CE", sistema = "SIM-DOFET")
 ```
 
 ## Argumentos
