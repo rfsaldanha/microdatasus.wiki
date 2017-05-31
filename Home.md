@@ -1,7 +1,7 @@
 # Manual de utilização do pacote
 
 * [Introdução](Introdução)
-* [datasusFetch]()
-* [datasusProcess]()
+* [datasusFetch](datasusFetch)
+* [datasusProcess](datasusProcess)
     * [Convenções SIM]()
 * [Arquivos de dados]()
