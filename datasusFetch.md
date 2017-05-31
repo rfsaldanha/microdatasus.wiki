@@ -1,0 +1,51 @@
+## Objetivo
+
+A função `datasusFetch` é responsável pelo download de dados do site do DataSUS. 
+
+## Utilização básica
+
+```r
+dados <- datasusFetch(anoIni = 2013, anoFim = 2014, uf = "RJ", sistema = "SIM-DO")
+```
+
+## Argumentos
+
+A função aceita os seguintes argumentos:
+* `anoIni` : Ano inicial.
+* `mesIni` : Mês inicial.
+* `anoFim` : Ano final.
+* `mesFim` : Mês final.
+* `uf` : Unidade Federativa.
+* `sistema` : Sistema de informações.
+
+### anoIni
+* Obrigatório.
+* Em um período de tempo, específica o primeiro ano dos dados.
+* Deve ser informado no formato `YYYY`. Exemplo: `2014`
+
+### mesIni
+* Necessário apenas para o sistema SIH.
+* Em um período de tempo, específica o primeiro mês dos dados.
+* Deve ser informado no formato `MM`. Exemplo: `01` para janeiro.
+
+### anoFim
+* Obrigatório.
+* Em um período de tempo, específica o último ano dos dados.
+* Deve ser informado no formato `YYYY`. Exemplo: `2014`
+
+### mesFim
+* Necessário apenas para o sistema SIH.
+* Em um período de tempo, específica o último mês dos dados.
+* Deve ser informado no formato `MM`. Exemplo: `01` para janeiro.
+
+### uf
+* Obrigatório. Por padrão utiliza `uf = "all"`.
+* Para especificar um estado, utilize a sigla em maiúsculo do mesmo. Por exemplo: `uf = "MG"`.
+* Para todos os estados, utilize `uf = "all"`.
+* Os sistemas SIM-DOFET, SIM-DOEXT, SIM-DOINF e SIM-DOMAT não são fornecidos por UF pelo DataSUS. Nestes casos, este argumento é ignorado.
+* A especificação de `uf` não implica em realizar o download exaustivo de todos os dados referentes a uma UF. Esta especificação realiza o download dos dados que foram agrupados no arquivo do DataSUS com o nome desta UF. Para ser exaustivo, realize o download de todos os estados e faça um filtro de acordo com a UF de residência.
+
+### sistema
+* Obrigatório. Por padrão utiliza `sistema = "SIM-DO"`.
+* Aceita: SIM-DO, SIM-DOFET, SIM-DOEXT, SIM-DOINF, SIM-DOMAT, SINASC, SIH-RD, SIH-RJ, SIH-SP, SIH-ER, CNES-LT, CNES-ST, CNES-DC, CNES-EQ, CNES-SR, CNES-HB, CNES-PF, CNES-EP, CNES-RC, CNES-IN, CNES-EE, CNES-EF, CNES-GM.
+* Acompanhe a inclusão de mais sistemas neste [link](https://github.com/rfsaldanha/downloadDataSUS/projects/1).
