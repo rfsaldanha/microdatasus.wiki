@@ -91,6 +91,26 @@ Os procedimentos seguem os arquivos de definição CNV disponibilizados pelo Dat
 * Tipo: numérico
 * Nota: código de 6 caracteres (sem dígito verificador)
 
+## COMUNSVOIM
+* Nome: Código do município de residência
+* Tipo: numérico
+* Nota: código de 6 caracteres (sem dígito verificador)
+
+## DTRECORIG
+* Nome: Código do município de residência
+* Tipo: numérico
+* Nota: código de 6 caracteres (sem dígito verificador)
+
+## DTRECORIGA
+* Nome: Código do município de residência
+* Tipo: numérico
+* Nota: código de 6 caracteres (sem dígito verificador)
+
+## ESC2010
+* Nome: Código do município de residência
+* Tipo: numérico
+* Nota: código de 6 caracteres (sem dígito verificador)
+
 ## LOCOCOR
 * Nome: Local de ocorrência do óbito
 * Referência: LOCOCOR.CNV
@@ -318,6 +338,16 @@ Os procedimentos seguem os arquivos de definição CNV disponibilizados pelo Dat
 * Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
 * Tipo: fator
 
+## ESCMAE2010
+* Nome: *variável desconhecida*
+* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
+* Tipo: fator
+
+## NUMERODV
+* Nome: *variável desconhecida*
+* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
+* Tipo: fator
+
 ## CODINST
 * Nome: *variável desconhecida*
 * Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
@@ -342,3 +372,62 @@ Os procedimentos seguem os arquivos de definição CNV disponibilizados pelo Dat
 ## DTRECEBIM
 * Nome: Data do recebimento
 * Tipo: date
+
+## FONTEINV
+* Nome: Fonte da investigação
+* Referência: FONTEINV.CNV
+* Tipo: fator
+* 9 : NA
+* 1 : Comitê de Mortalidade Materna e/ou Infantil
+* 2 : Visita familiar / Entrevista família
+* 3 : Estabelecimento de saúde / Prontuário
+* 4 : Relacionamento com outros bancos de dados
+* 5 : SVO
+* 6 : IML
+* 7 : Outra fonte
+* 8 : Múltiplas fontes
+
+## HORAOBITO
+* Nome: Hora do óbito
+* Tipo: date
+
+## NUMERODN
+* Nome: Número da declaração de nascimento
+* Tipo: numeric
+
+## TPASSINA
+* Nome: *variável desconhecida*
+* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
+* Tipo: fator
+
+## TPPOS
+* Nome: Investigação do óbito
+* Referência: INVESTIG.CNV
+* Tipo: fator
+* S : Investigado
+* N : Não investigado
+
+## MORTEPARTO
+* Nome: *variável desconhecida*
+* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
+* Tipo: fator
+
+## TPOBITOCOR
+* Nome: *variável desconhecida*
+* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
+* Tipo: fator
+
+## DTCADINF
+* Nome: *variável desconhecida*
+* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
+* Tipo: fator
+
+## ORIGEM
+* Nome: *variável desconhecida*
+* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
+* Tipo: fator
+
+## CAUSAMAT
+* Nome: *variável desconhecida*
+* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
+* Tipo: fator
