@@ -1,8 +1,8 @@
 # Pré-processamento arquivos SIM
 
-Segue abaixo os procedimentos de pré-processamento realizados pelo pacote para arquivos SIM posteriores a 1996 para cada variável do banco. Arquivos anteriores a 1996 não são suportados nesta versão.
+Seguem abaixo os procedimentos de pré-processamento realizados pelo pacote para arquivos SIM posteriores a 1996 para cada variável do banco. Arquivos anteriores a 1996 não são suportados nesta versão.
 
-Os procedimentos seguem os arquivos de definição CNV disponibilizados pelo DataSUS. Exceções são explicadas quando necessário. 
+Os procedimentos seguem os arquivos de definição CNV disponibilizados pelo DataSUS, conforme referenciados pelo arquivo `OBITO.DEF`. Situações de exceção são explicadas quando necessário.
 
 **Como padrão, todos os campos preenchidos como "Não informado" ou "Ignorado" são tratados como NA.**
 
@@ -76,12 +76,68 @@ Os procedimentos seguem os arquivos de definição CNV disponibilizados pelo Dat
 
 ## OCUP
 * Nome: Ocupação
-* Referência: OCUPA.CNV
+* Referência: OCUPA.CNV e CBO2002.CNV
 * Tipo: fator
-* Nota: Preenchida conforme tabela constante no arquivo `OCUPA.CNV`. A tabela pode ser visualizada com `data(tabOcupacao)`.
-* Nota: A tabela de referência utilizada pelo DataSUS contém o mesmo código empregado para mais de uma ocupação. Por exemplo, o código "00200" refere-se às ocupações "APLICADOR SEM ESPECIFICACAO", "AUTONOMO", "CLASSIFICADOR SEM ESPECIFICACAO" entre outras, de modo simultâneo. Optou-se por realizar a junção do banco de acordo com o primeiro registro encontrado na tabela de referência.
+* Nota: Para óbitos até 2005 incluso, segue-se o arquivo `OCUPA.CNV`. Para óbitos à partir de 2006, segue-se a tabela `CBO2002.CNV`.
+* As tabelas podem ser visualizadas com `data(tabOcupacao)` e `data(tabCBO)`.
+* Nota: A tabela de referência `OCUPA.CNV` utilizada pelo DataSUS contém o mesmo código empregado para mais de uma ocupação. Por exemplo, o código "00200" refere-se às ocupações "APLICADOR SEM ESPECIFICACAO", "AUTONOMO", "CLASSIFICADOR SEM ESPECIFICACAO" entre outras, de modo simultâneo. Optou-se por realizar a junção do banco de acordo com o primeiro registro encontrado na tabela de referência. Este caso aplica-se apenas para óbitos até 2005 incluso.
 
 ## CODBAIRES
 * Nome: *variável desconhecida*
 * Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
+
+## CODMUNRES
+* Nome: Código do município de residência
+* Tipo: numérico
+* Nota: código de 6 caracteres (sem dígito verificador)
+
+## LOCOCOR
+* Nome: Local de ocorrência do óbito
+* Referência: LOCOCOR.CNV
+* Tipo: fator
+* 9 : NA
+* 1 : Hospital
+* 2 : Outro estabelecimento de saúde
+* 3 : Domicílio
+* 4 : Via pública
+* 5 : Outros
+
+## CODMUNOCOR
+* Nome: Código do município de ocorrência do óbito
+* Tipo: numérico
+* Nota: código de 6 caracteres (sem dígito verificador)
+
+## IDADEMAE
+* Nome: Idade da mãe
+* Tipo: numérica
+* Nota: o arquivo de referência `IDADEMAE.CNV` estabele-se a criação de faixas etárias. Optou-se por manter a idade da mãe em sua medida original.
+* 0 : NA
+
+## ESCMAE
+* Nome: Escolaridade da mãe
+* Referência: INSTRUC.CNV
+* Tipo: fator
+* 0, 6, 7, 9, A : NA
+* 1 : Nenhuma
+* 2: 1 a 3 anos
+* 3 : 4 a 7 anos
+* 4 : 8 a 11 anos
+* 5 : 12 e mais
+* 8 : De 9 a 11 anos
+
+## OCUPMAE
+* Nome: Ocupação da mãe
+* Referência: OCUPA.CNV e CBO2002.CNV
+* Tipo: fator
+* Nota: Para óbitos até 2005 incluso, segue-se o arquivo `OCUPA.CNV`. Para óbitos à partir de 2006, segue-se a tabela `CBO2002.CNV`.
+* As tabelas podem ser visualizadas com `data(tabOcupacao)` e `data(tabCBO)`.
+* Nota: A tabela de referência `OCUPA.CNV` utilizada pelo DataSUS contém o mesmo código empregado para mais de uma ocupação. Por exemplo, o código "00200" refere-se às ocupações "APLICADOR SEM ESPECIFICACAO", "AUTONOMO", "CLASSIFICADOR SEM ESPECIFICACAO" entre outras, de modo simultâneo. Optou-se por realizar a junção do banco de acordo com o primeiro registro encontrado na tabela de referência. Este caso aplica-se apenas para óbitos até 2005 incluso.
+
+## QTDFILVIVO
+* Nome: Quantidade de filhos vivos
+* Tipo: numérica
+
+## QTDFILMORT
+* Nome: Quantidade de filhos mortos
+* Tipo: numérica
 
