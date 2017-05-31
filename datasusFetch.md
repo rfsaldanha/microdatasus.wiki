@@ -60,6 +60,7 @@ A função aceita os seguintes argumentos:
 
 ## Detalhes
 * Para a utilização desta função é necessário que o computador esteja conectado à Internet e que o site FTP do DataSUS esteja funcionando corretamente.
+* Ao tentar realizar o download de dados de um período em que não haja dados disponíveis ou se ocorrer alguma falha na Internet durante o processo de download, a função `datasusFetch` irá realizar o download dos dados que estejam disponíveis e informar quais arquivos não puderam ser baixados. **Esteja atento às mensagens do processo de download**.
 * Esta função baixa os arquivos DBC do site do DataSUS para uma pasta temporária e os lê através do pacote `read.dbc`.
 * Após o download, os arquivos DBC são apagados do computador, restando apenas o `data.frame` de descarga especificado no R.
 * Alguns sistemas de informação apresentam variáveis diferentes no decorrer dos anos. Ao realizar o download de dados nestes períodos, a função `datasusFetch` acrescenta as variáveis novas preenchendo automaticamente com `NA` os registros de anos em que ela não existia através da função `plyr::rbind.fill`.
