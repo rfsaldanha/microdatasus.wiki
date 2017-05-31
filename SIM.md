@@ -237,7 +237,7 @@ Os procedimentos seguem os arquivos de definição CNV disponibilizados pelo Dat
 * 1 : Sim
 * 2 : Não
 
-## CAUSABAS
+## CAUSABAS, CAUSABAS_O
 * Nome: Causa básica do óbito
 * Tipo: fator
 * Nota: Código CID-10
@@ -246,6 +246,8 @@ Os procedimentos seguem os arquivos de definição CNV disponibilizados pelo Dat
 * Nome: Linha A do atestado de óbito
 * Tipo: fator
 
+## CB_PRE
+* Nome: **
 ## LINHAB
 * Nome: Linha A do atestado de óbito
 * Tipo: fator
@@ -275,6 +277,7 @@ Os procedimentos seguem os arquivos de definição CNV disponibilizados pelo Dat
 ## ACIDTRAB
 * Nome: Acidente de trabalho
 * Referência: ACIDTRAB.CNV
+* Tipo: fator
 * 9 : NA
 * 1 : Sim
 * 2 : Não
@@ -282,8 +285,60 @@ Os procedimentos seguem os arquivos de definição CNV disponibilizados pelo Dat
 ## FONTE
 * Nome: Fonte da informação
 * Referência: FONTINFO.CNV
+* Tipo: fator
 * 9 : NA
 * 1 : Boletim de Ocorrência
 * 2 : Hospital
 * 3 : Família
 * 4 : Outro
+
+## ATESTANTE
+* Nome: Atestante
+* Referência: ATESTANT.CNV
+* Nota: variável disponível à partir de 2001 incluso
+* Tipo: fator
+* 0, 6, 7, 8, 9 : NA
+* 1 : Sim
+* 2 : Substituto
+* 3 : IML
+* 4 : SVO
+* 5 : Outro
+
+## CODESTAB
+* Nome: Código do estabelecimento
+* Tipo: string
+
+## CB_PRE
+* Nome: *variável desconhecida*
+* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
+* Tipo: fator
+
+## CODBAIOCOR
+* Nome: *variável desconhecida*
+* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
+* Tipo: fator
+
+## CODINST
+* Nome: *variável desconhecida*
+* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
+* Referência: CODINST.CNV
+* Tipo: fator
+* E : Estadual
+* R : Regional
+* M : Municipal
+
+## DTATESTADO
+* Nome: Data do atestado
+* Tipo: date
+
+## DTCADASTRO
+* Nome: Data do cadastro
+* Tipo: date
+
+## DTINVESTIG
+* Nome: Data da investigação
+* Tipo: date
+
+## DTRECEBIM
+* Nome: Data do recebimento
+* Tipo: date
