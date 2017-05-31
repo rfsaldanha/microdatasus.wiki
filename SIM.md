@@ -348,6 +348,21 @@ Os procedimentos seguem os arquivos de definição CNV disponibilizados pelo Dat
 * Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
 * Tipo: fator
 
+## NUMSUS
+* Nome: *variável desconhecida*
+* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
+* Tipo: fator
+
+## STDOEPIDEM
+* Nome: *variável desconhecida*
+* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
+* Tipo: fator
+
+## STDONOVA
+* Nome: *variável desconhecida*
+* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
+* Tipo: fator
+
 ## CODINST
 * Nome: *variável desconhecida*
 * Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
@@ -406,6 +421,39 @@ Os procedimentos seguem os arquivos de definição CNV disponibilizados pelo Dat
 * Tipo: fator
 * S : Investigado
 * N : Não investigado
+
+## UFINFORM
+* Nome: Unidade Federativa onde foi informado o óbito
+* Referência: INVESTIG.CNV
+* Tipo: fator
+* 0, 99 : NA
+* 11 : Rondônia
+* 12 : Acre
+* 13 : Amazonas
+* 14 : Roraima
+* 15 : Pará
+* 16 : Amapá
+* 17 : Tocantins
+* 21 : Maranhão
+* 22 : Piauí
+* 23 : Ceará
+* 24 : Rio Grande do Norte
+* 25 : Paraíba
+* 20, 26 : Pernambuco
+* 27 : Alagoas
+* 28 : Sergipe
+* 29 : Bahia
+* 31 : Minas Gerais
+* 32 : Espírito Santo
+* 33 : Rio de Janeiro
+* 35 : São Paulo
+* 41 : Paraná
+* 42 : Santa Catarina
+* 43 : Rio Grande do Sul
+* 50 : Mato Grosso do Sul
+* 51 : Mato Grosso
+* 52 : Goiás
+* 53 : Distrito Federal
 
 ## MORTEPARTO
 * Nome: *variável desconhecida*
