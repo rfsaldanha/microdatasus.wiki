@@ -189,10 +189,19 @@ Os procedimentos seguem os arquivos de definição CNV disponibilizados pelo Dat
 * Nota: o arquivo de referência `PESO.CNV` estabelece a criação de faixas de peso. Optou-se por manter a observação em sua medida original.
 * 0 : NA
 
-# OBITOGRAV
+## OBITOGRAV
 * Nome: Óbito na gravidez
 * Referência: OBITOGRAV.CNV
 * Tipo: fator
 * 3, 4, 5, 6, 7, 8, 9 : NA
 * 1 : Sim
 * 2 : Não
+
+## OBITOPUERP
+* Nome: Óbito no puerpério
+* Referência: OBITOPUERP.CNV
+* Tipo: fator
+* 4, 5, 6, 7, 8, 9 : NA
+* 1 : De 0 a 42 dias
+* 2 : De 43 dias a 1 ano
+* 3 : Não
