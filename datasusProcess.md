@@ -6,6 +6,7 @@ A função `datasusProcess` é responsável pelo pré-processamento dos dados ba
 
 ```r
 dados <- datasusProcess(dados, "SIM-DO")
+dados <- datasusProcess(dados, "SIM-DO", dadosMunRes = FALSE)
 ```
 
 ## Argumentos
