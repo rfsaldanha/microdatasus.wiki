@@ -172,3 +172,13 @@ Os procedimentos seguem os arquivos de definição CNV disponibilizados pelo Dat
 * 0, 3, 4, 5, 6 ,7 ,8 ,9 : NA
 * 1 : Vaginal
 * 2 : Cesáreo
+
+## OBITOPARTO
+* Nome: Óbito no parto
+* Referência: OBITOPARTO.CNV
+* Tipo: fator
+* 0, 4, 5, 6 ,7 ,8 ,9 : NA
+* 1 : Antes
+* 2 : Durante
+* 3 : Depois
+* Nota: Os códigos 0, 5, 6, 7, 8 e 9 são atribuidos como "Erro" no arquivo `OBITOPARTO.CNV`., Optou-se por considerá-los como NA.
