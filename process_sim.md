@@ -5,8 +5,8 @@ A função `process_sim ` é responsável pelo pré-processamento dos dados do S
 ## Exemplos de uso
 
 ```r
+dados <- fetch_datasus(year_start = 2011, year_end = 2011, uf = "RJ", information_system = "SIM-DO")
 dados <- process_sim(dados)
-dados <- process_sim(dados, municipality_data = FALSE)
 ```
 
 ## Argumentos
