@@ -6,21 +6,65 @@ Os procedimentos seguem os arquivos de definição CNV disponibilizados pelo Dat
 
 **Como padrão, todos os campos preenchidos como "Não informado" ou "Ignorado" são tratados como NA.**
 
+## NUMERODO
+* Nome: Número da DO, sequencial por UF e por ano.
+* Tipo: texto
+
+## CODINST
+* Nome: *variável desconhecida*
+* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
+* Tipo: fator
+* E : Estadual
+* R : Regional
+* M : Municipal
+
+## NUMERODV
+* Nome: *variável desconhecida*
+* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
+* Tipo: texto
+
+## ORIGEM
+* Nome: *variável desconhecida*
+* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
+* Tipo: texto
+
 ## TIPOBITO
 * Nome: Tipo do óbito
-* Referência: TIPOBITO.CNV
 * Tipo: fator
-* 0 : NA
-* 9 : NA
 * 1 : Fetal
 * 2 : Não Fetal
+* 0;9 : NA
+
+## DTOBITO
+* Nome: Data do óbito
+* Tipo: data
+
+## HORAOBITO
+* Nome: hora do falecimento
+* Tipo: texto
+
+## NUMSUS
+* Nome: *variável desconhecida*
+* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
+* Tipo: texto
 
 ## NATURAL
-* Nome: naturalidade
-* Referência: NATURAL.CNV
+* Nome: Naturalidade, conforme a tabela de países. Se for brasileiro, porém, o primeiro digito contêm 8 e os demais caracteres correspondem a UF de naturalidade.
 * Tipo: fator
-* Nota: Preenchida conforme tabela constante no arquivo `NATURAL.CNV`. A tabela pode ser visualizada com `data(tabNaturalidade)`.
-* Nota: é informado o país de naturalidade ou o estado de naturalidade se brasileiro.
+* Nota: Preenchida conforme tabela constante no arquivo `NATURAL.CNV`.
+
+## CODMUNNATU
+* Nome: *variável desconhecida*
+* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
+* Tipo: texto
+
+## DTNASC
+* Nome: data de nascimento do falecido
+* Tipo: data
+
+## IDADE
+* Nome: idade (codificada)
+* Tipo: texto
 
 ## IDADEhoras, IDADEdias, IDADEmeses, IDADEanos
 * Nome: Idade em horas, Idade em dias, Idade em anos
@@ -33,54 +77,61 @@ Os procedimentos seguem os arquivos de definição CNV disponibilizados pelo Dat
 
 ## SEXO
 * Nome: Sexo
-* Referência: SEXO.CNV
 * Tipo: fator
-* 0 : NA
-* 9 : NA
 * 1 : Masculino
 * 2 : Feminino
+* 0;9 : NA
 
 ## RACACOR
 * Nome: Raça ou cor
-* Referência: RACACOR.CNV
 * Tipo: fator
-* 0, 6, 7, 8, 9 : NA
 * 1 : Branca
 * 2 : Preta
 * 3 : Amarela
 * 4 : Parda
 * 5 : Indígena
+* 0;6;7;8;9 : NA
 
 ## ESTCIV
 * Nome: Estado civil
-* Referência: ESTCIV.CNV
 * Tipo: fator
-* 0, 6, 7, 8, 9 : NA
 * 1 : Solteiro
 * 2 : Casado
 * 3 : Viúvo
 * 4 : Separado judicialmente
 * 5 : União consensual
+* 0;6;7;8;9 : NA
 
 ## ESC
 * Nome: Escolaridade
-* Referência: INSTRUC.CNV
 * Tipo: fator
-* 0, 6, 7, 9, A : NA
 * 1 : Nenhuma
 * 2: 1 a 3 anos
 * 3 : 4 a 7 anos
 * 4 : 8 a 11 anos
 * 5 : 12 e mais
 * 8 : De 9 a 11 anos
+* 0;6;7;9;A : NA
+
+## ESC2010
+* Nome: *variável desconhecida*
+* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
+* Tipo: texto
+
+## SERIESCFAL
+* Nome: *variável desconhecida*
+* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
+* Tipo: texto
 
 ## OCUP
 * Nome: Ocupação
-* Referência: OCUPA.CNV e CBO2002.CNV
 * Tipo: fator
-* Nota: Para óbitos até 2005 incluso, segue-se o arquivo `OCUPA.CNV`. Para óbitos à partir de 2006, segue-se a tabela `CBO2002.CNV`.
-* As tabelas podem ser visualizadas com `data(tabOcupacao)` e `data(tabCBO)`.
+* Nota: Para óbitos até 2005 incluso, segue-se a tabela `OCUPA.CNV`. Para óbitos à partir de 2006, segue-se a tabela `CBO2002.CNV`.
 * Nota: A tabela de referência `OCUPA.CNV` utilizada pelo DataSUS contém o mesmo código empregado para mais de uma ocupação. Por exemplo, o código "00200" refere-se às ocupações "APLICADOR SEM ESPECIFICACAO", "AUTONOMO", "CLASSIFICADOR SEM ESPECIFICACAO" entre outras, de modo simultâneo. Optou-se por realizar a junção do banco de acordo com o primeiro registro encontrado na tabela de referência. Este caso aplica-se apenas para óbitos até 2005 incluso.
+
+## CODMUNRES
+* Nome: Município de residência do falecido
+* Tipo: texto
 
 ## CODBAIRES
 * Nome: *variável desconhecida*
@@ -91,37 +142,46 @@ Os procedimentos seguem os arquivos de definição CNV disponibilizados pelo Dat
 * Tipo: numérico
 * Nota: código de 6 caracteres (sem dígito verificador)
 
-## COMUNSVOIM
+## LOCOCOR
+* Nome: Local de ocorrência do óbito
+* Tipo: fator
+* 1 : Hospital
+* 2 : Outro estabelecimento de saúde
+* 3 : Domicílio
+* 4 : Via pública
+* 5 : Outros
+* 9 : NA
+
+## CODESTAB
+* Nome: Código do estabelecimento
+* Tipo: texto
+
+## ESTABDESCR
 * Nome: *variável desconhecida*
 * Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
-* Tipo: fator
+* Tipo: texto
 
-## DTRECORIG
-* Nome: *variável desconhecida*
-* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
-* Tipo: fator
+## CODMUNOCOR
+* Nome: Código do município de ocorrência do óbito
+* Tipo: texto
 
-## DTRECORIGA
-* Nome: *variável desconhecida*
-* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
-* Tipo: fator
+## IDADEMAE
+* Nome: Idade da mãe
+* Tipo: numérica
+* 0 : NA
 
-## DTREGCART
-* Nome: *variável desconhecida*
-* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
+## ESCMAE
+* Nome: Escolaridade da mãe
 * Tipo: fator
+* 1 : Nenhuma
+* 2 : 1 a 3 anos
+* 3 : 4 a 7 anos
+* 4 : 8 a 11 anos
+* 5 : 12 e mais
+* 8 : De 9 a 11 anos
+* 0;6;7;9;A : NA
 
-## NUMREGCART
-* Nome: *variável desconhecida*
-* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
-* Tipo: fator
-
-## SEMAGESTAC
-* Nome: *variável desconhecida*
-* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
-* Tipo: fator
-
-## SERIESCFAL
+## ESCMAE2010
 * Nome: *variável desconhecida*
 * Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
 * Tipo: fator
@@ -131,72 +191,8 @@ Os procedimentos seguem os arquivos de definição CNV disponibilizados pelo Dat
 * Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
 * Tipo: fator
 
-## TPMORTEOCO
-* Nome: *variável desconhecida*
-* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
-* Tipo: fator
-
-## DTCONINV
-* Nome: *variável desconhecida*
-* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
-* Tipo: fator
-
-## ALTCAUSA
-* Nome: *variável desconhecida*
-* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
-* Tipo: fator
-
-## CODCART
-* Nome: Código do cartório
-* Tipo: string
-
-## CODMUNCART
-* Nome: Código do cartório
-* Tipo: numérico
-* Nota: código de 6 caracteres (sem dígito verificador)
-
-## ESC2010
-* Nome: Código do município de residência
-* Tipo: numérico
-* Nota: código de 6 caracteres (sem dígito verificador)
-
-## LOCOCOR
-* Nome: Local de ocorrência do óbito
-* Referência: LOCOCOR.CNV
-* Tipo: fator
-* 9 : NA
-* 1 : Hospital
-* 2 : Outro estabelecimento de saúde
-* 3 : Domicílio
-* 4 : Via pública
-* 5 : Outros
-
-## CODMUNOCOR
-* Nome: Código do município de ocorrência do óbito
-* Tipo: numérico
-* Nota: código de 6 caracteres (sem dígito verificador)
-
-## IDADEMAE
-* Nome: Idade da mãe
-* Tipo: numérica
-* Nota: o arquivo de referência `IDADEMAE.CNV` estabelece a criação de faixas etárias. Optou-se por manter a observação em sua medida original.
-* 0 : NA
-
-## ESCMAE
-* Nome: Escolaridade da mãe
-* Referência: INSTRUC.CNV
-* Tipo: fator
-* 0, 6, 7, 9, A : NA
-* 1 : Nenhuma
-* 2 : 1 a 3 anos
-* 3 : 4 a 7 anos
-* 4 : 8 a 11 anos
-* 5 : 12 e mais
-* 8 : De 9 a 11 anos
-
 ## OCUPMAE
 * Nome: Ocupação da mãe
-* Referência: OCUPA.CNV e CBO2002.CNV
 * Tipo: fator
 * Nota: Para óbitos até 2005 incluso, segue-se o arquivo `OCUPA.CNV`. Para óbitos à partir de 2006, segue-se a tabela `CBO2002.CNV`.
 * As tabelas podem ser visualizadas com `data(tabOcupacao)` e `data(tabCBO)`.
@@ -212,18 +208,20 @@ Os procedimentos seguem os arquivos de definição CNV disponibilizados pelo Dat
 
 ## GRAVIDEZ
 * Nome: Gravidez
-* Referência: GRAVIDEZ.CNV
 * Tipo: fator
-* 9 : NA
 * 1 : Única
 * 2 : Dupla
 * 3 : Tríplice e mais
+* 9 : NA
+
+## SEMAGESTAC
+* Nome: *variável desconhecida*
+* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
+* Tipo: fator
 
 ## GESTACAO
 * Nome: Gestação
-* Referência: GESTACAO.CNV
 * Tipo: fator
-* 0, 9 : NA
 * A : 21 a 27 semanas
 * 1 : Menos de 22 semanas
 * 2 : 22 a 27 semanas
@@ -233,321 +231,106 @@ Os procedimentos seguem os arquivos de definição CNV disponibilizados pelo Dat
 * 6 : 42 semanas e mais
 * 7 : 28 semanas e mais
 * 8 : 28 a 36 semanas
+* 0;9 : NA
 
 ## PARTO
 * Nome: Parto
-* Referência: PARTO.CNV
 * Tipo: fator
-* 0, 3, 4, 5, 6 ,7 ,8 ,9 : NA
 * 1 : Vaginal
 * 2 : Cesáreo
+* 0;3;4;5;6;7;8;9 : NA
 
 ## OBITOPARTO
 * Nome: Óbito no parto
-* Referência: OBITOPARTO.CNV
 * Tipo: fator
 * Nota: Os códigos 0, 5, 6, 7, 8 e 9 são atribuidos como "Erro" no arquivo `OBITOPARTO.CNV`, Optou-se por considerá-los como NA.
-* 0, 4, 5, 6 ,7 ,8 ,9 : NA
 * 1 : Antes
 * 2 : Durante
 * 3 : Depois
+* 0;4;5;6;7;8;9 : NA
 
 ## PESO
 * Nome: Peso
 * Tipo: numérica
-* Nota: o arquivo de referência `PESO.CNV` estabelece a criação de faixas de peso. Optou-se por manter a observação em sua medida original.
 * 0 : NA
-
-## OBITOGRAV
-* Nome: Óbito na gravidez
-* Referência: OBITOGRAV.CNV
-* Tipo: fator
-* 3, 4, 5, 6, 7, 8, 9 : NA
-* 1 : Sim
-* 2 : Não
-
-## OBITOPUERP
-* Nome: Óbito no puerpério
-* Referência: OBITOPUERP.CNV
-* Tipo: fator
-* 4, 5, 6, 7, 8, 9 : NA
-* 1 : De 0 a 42 dias
-* 2 : De 43 dias a 1 ano
-* 3 : Não
-
-## ASSISTMED
-* Nome: Assistência médica
-* Referência: ASSISTMED.CNV
-* Tipo: fator
-* 9 : NA
-* 1 : Sim
-* 2 : Não
-
-## EXAME
-* Nome: Exame
-* Referência: EXAME.CNV
-* Tipo: fator
-* 9 : NA
-* 1 : Sim
-* 2 : Não
-
-## CIRURGIA
-* Nome: Cirurgia
-* Referência: CIRURGIA.CNV
-* Tipo: fator
-* 9 : NA
-* 1 : Sim
-* 2 : Não
-
-## NECROPSIA
-* Nome: Necropsia
-* Referência: NECROPS.CNV
-* 9 : NA
-* 1 : Sim
-* 2 : Não
-
-## CAUSABAS, CAUSABAS_O
-* Nome: Causa básica do óbito
-* Tipo: fator
-* Nota: Código CID-10
-
-## LINHAA
-* Nome: Linha A do atestado de óbito
-* Tipo: fator
-
-## LINHAB
-* Nome: Linha A do atestado de óbito
-* Tipo: fator
-
-## LINHAC
-* Nome: Linha A do atestado de óbito
-* Tipo: fator
-
-## LINHAD
-* Nome: Linha A do atestado de óbito
-* Tipo: fator
-
-## LINHAII
-* Nome: Linha II do atestado de óbito
-* Tipo: fator
-
-## CIRCOBITO
-* Nome: Circunstância do óbito
-* Referência: TIPOVIOL.CNV
-* Tipo: fator
-* 0, 5, 6, 7, 8, 9 : NA
-* 1 : Acidente
-* 2 : Suicídio
-* 3 : Homicídio
-* 4 : Outro
-
-## ACIDTRAB
-* Nome: Acidente de trabalho
-* Referência: ACIDTRAB.CNV
-* Tipo: fator
-* 9 : NA
-* 1 : Sim
-* 2 : Não
-
-## FONTE
-* Nome: Fonte da informação
-* Referência: FONTINFO.CNV
-* Tipo: fator
-* 9 : NA
-* 1 : Boletim de Ocorrência
-* 2 : Hospital
-* 3 : Família
-* 4 : Outro
-
-## ATESTANTE
-* Nome: Atestante
-* Referência: ATESTANT.CNV
-* Nota: variável disponível à partir de 2001 incluso
-* Tipo: fator
-* 0, 6, 7, 8, 9 : NA
-* 1 : Sim
-* 2 : Substituto
-* 3 : IML
-* 4 : SVO
-* 5 : Outro
-
-## CODESTAB
-* Nome: Código do estabelecimento
-* Tipo: string
-
-## CB_PRE
-* Nome: *variável desconhecida*
-* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
-* Tipo: fator
-
-## CODBAIOCOR
-* Nome: *variável desconhecida*
-* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
-* Tipo: fator
-
-## ESCMAE2010
-* Nome: *variável desconhecida*
-* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
-* Tipo: fator
-
-## NUMERODV
-* Nome: *variável desconhecida*
-* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
-* Tipo: fator
-
-## NUMSUS
-* Nome: *variável desconhecida*
-* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
-* Tipo: fator
-
-## STDOEPIDEM
-* Nome: *variável desconhecida*
-* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
-* Tipo: fator
-
-## STDONOVA
-* Nome: *variável desconhecida*
-* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
-* Tipo: fator
-
-## DIFDATA
-* Nome: *variável desconhecida*
-* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
-* Tipo: fator
-
-## DTCONCASO
-* Nome: *variável desconhecida*
-* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
-* Tipo: fator
-
-## CODINST
-* Nome: *variável desconhecida*
-* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
-* Referência: CODINST.CNV
-* Tipo: fator
-* E : Estadual
-* R : Regional
-* M : Municipal
-
-## DTATESTADO
-* Nome: Data do atestado
-* Tipo: date
-
-## DTCADASTRO
-* Nome: Data do cadastro
-* Tipo: date
-
-## DTINVESTIG
-* Nome: Data da investigação
-* Tipo: date
-
-## DTRECEBIM
-* Nome: Data do recebimento
-* Tipo: date
-
-## FONTEINV
-* Nome: Fonte da investigação
-* Referência: FONTEINV.CNV
-* Tipo: fator
-* 9 : NA
-* 1 : Comitê de Mortalidade Materna e/ou Infantil
-* 2 : Visita familiar / Entrevista família
-* 3 : Estabelecimento de saúde / Prontuário
-* 4 : Relacionamento com outros bancos de dados
-* 5 : SVO
-* 6 : IML
-* 7 : Outra fonte
-* 8 : Múltiplas fontes
-
-## HORAOBITO
-* Nome: Hora do óbito
-* Tipo: date
 
 ## NUMERODN
 * Nome: Número da declaração de nascimento
-* Tipo: numeric
+* Tipo: texto
 
-## TPASSINA
+## TPMORTEOCO
 * Nome: *variável desconhecida*
 * Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
 * Tipo: fator
 
-## TPPOS
-* Nome: Investigação do óbito
-* Referência: INVESTIG.CNV
+## OBITOGRAV
+* Nome: Óbito na gravidez
 * Tipo: fator
-* S : Investigado
-* N : Não investigado
+* 1 : Sim
+* 2 : Não
+* 3;4;5;6;7;8;9 : NA
 
-## UFINFORM
-* Nome: Unidade Federativa onde foi informado o óbito
-* Referência: INVESTIG.CNV
+## OBITOPUERP
+* Nome: Óbito no puerpério
 * Tipo: fator
-* 0, 99 : NA
-* 11 : Rondônia
-* 12 : Acre
-* 13 : Amazonas
-* 14 : Roraima
-* 15 : Pará
-* 16 : Amapá
-* 17 : Tocantins
-* 21 : Maranhão
-* 22 : Piauí
-* 23 : Ceará
-* 24 : Rio Grande do Norte
-* 25 : Paraíba
-* 20, 26 : Pernambuco
-* 27 : Alagoas
-* 28 : Sergipe
-* 29 : Bahia
-* 31 : Minas Gerais
-* 32 : Espírito Santo
-* 33 : Rio de Janeiro
-* 35 : São Paulo
-* 41 : Paraná
-* 42 : Santa Catarina
-* 43 : Rio Grande do Sul
-* 50 : Mato Grosso do Sul
-* 51 : Mato Grosso
-* 52 : Goiás
-* 53 : Distrito Federal
+* 1 : De 0 a 42 dias
+* 2 : De 43 dias a 1 ano
+* 3 : Não
+* 4;5;6;7;8;9 : NA
 
-## MORTEPARTO
-* Nome: *variável desconhecida*
-* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
+## ASSISTMED
+* Nome: Assistência médica
 * Tipo: fator
+* 1 : Sim
+* 2 : Não
+* 9 : NA
 
-## TPOBITOCOR
-* Nome: *variável desconhecida*
-* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
+## EXAME
+* Nome: Exame
 * Tipo: fator
+* 1 : Sim
+* 2 : Não
+* 9 : NA
 
-## DTCADINF
-* Nome: *variável desconhecida*
-* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
+## CIRURGIA
+* Nome: Cirurgia
 * Tipo: fator
+* 1 : Sim
+* 2 : Não
+* 9 : NA
 
-## ORIGEM
-* Nome: *variável desconhecida*
-* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
-* Tipo: fator
+## NECROPSIA
+* Nome: Necropsia
+* 9 : NA
+* 1 : Sim
+* 2 : Não
 
-## CAUSAMAT
-* Nome: *variável desconhecida*
-* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
-* Tipo: fator
+## LINHAA
+* Nome: Linha A do atestado de óbito
+* Tipo: texto
 
-## ATESTADO
-* Nome: *variável desconhecida*
-* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
-* Tipo: fator
+## LINHAB
+* Nome: Linha A do atestado de óbito
+* Tipo: texto
 
-## CODIFICADO
-* Nome: *variável desconhecida*
-* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
-* Tipo: fator
+## LINHAC
+* Nome: Linha A do atestado de óbito
+* Tipo: texto
 
-## CODMUNNATU
+## LINHAD
+* Nome: Linha A do atestado de óbito
+* Tipo: texto
+
+## LINHAII
+* Nome: Linha II do atestado de óbito
+* Tipo: texto
+
+## CAUSABAS
+* Nome: Causa básica do óbito
+* Tipo: texto
+* Nota: Código CID-10
+
+## CB_PRE
 * Nome: *variável desconhecida*
 * Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
 * Tipo: fator
@@ -556,67 +339,218 @@ Os procedimentos seguem os arquivos de definição CNV disponibilizados pelo Dat
 * Nome: Número do CRM do médico responsável pela declaração de óbito
 * Tipo: fator
 
-## ESCFALAGR1
+## COMUNSVOIM
 * Nome: *variável desconhecida*
 * Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
-* Tipo: fator
+* Tipo: texto
 
-## ESCMAEAGR1
-* Nome: *variável desconhecida*
-* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
-* Tipo: fator
+## DTATESTADO
+* Nome: Data do atestado
+* Tipo: date
 
-## ESTABDESCR
-* Nome: *variável desconhecida*
-* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
+## CIRCOBITO
+* Nome: Circunstância do óbito
 * Tipo: fator
+* 1 : Acidente
+* 2 : Suicídio
+* 3 : Homicídio
+* 4 : Outro
+* 0;5;6;7;8;9 : NA
 
-## FONTES
-* Nome: *variável desconhecida*
-* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
+## ACIDTRAB
+* Nome: Acidente de trabalho
 * Tipo: fator
+* 1 : Sim
+* 2 : Não
+* 9 : NA
 
-## FONTESINF
-* Nome: *variável desconhecida*
-* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
+## FONTE
+* Nome: Fonte da informação
 * Tipo: fator
-
-## NUDIASINF
-* Nome: *variável desconhecida*
-* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
-* Tipo: fator
-
-## NUDIASOBCO
-* Nome: *variável desconhecida*
-* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
-* Tipo: fator
+* 1 : Boletim de Ocorrência
+* 2 : Hospital
+* 3 : Família
+* 4 : Outro
+* 9 : NA
 
 ## NUMEROLOTE
 * Nome: *variável desconhecida*
 * Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
 * Tipo: fator
 
+## TPPOS
+* Nome: Investigação do óbito
+* Tipo: fator
+* S : Investigado
+* N : Não investigado
+
+## DTINVESTIG
+* Nome: Data da investigação
+* Tipo: date
+
+## CAUSABAS_O
+* Nome: Causa básica do óbito
+* Tipo: texto
+* Nota: Código CID-10
+
+## DTCADASTRO
+* Nome: Data do cadastro
+* Tipo: date
+
+## ATESTANTE
+* Nome: Atestante
+* Nota: variável disponível à partir de 2001 incluso
+* Tipo: fator
+* 1 : Sim
+* 2 : Substituto
+* 3 : IML
+* 4 : SVO
+* 5 : Outro
+* 0;6;7;8;9 : NA
+
 ## STCODIFICA
 * Nome: *variável desconhecida*
 * Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
-* Tipo: fator
+* Tipo: texto
 
-## TPNIVELINV
+## CODIFICADO
 * Nome: *variável desconhecida*
 * Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
-* Tipo: fator
+* Tipo: texto
 
-## TPRESGINFO
+## VERSAOSIST
 * Nome: *variável desconhecida*
 * Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
-* Tipo: fator
+* Tipo: texto
 
 ## VERSAOSCB
 * Nome: *variável desconhecida*
 * Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
-* Tipo: fator
+* Tipo: texto
 
-## VERSAOSIST
+## FONTEINV
+* Nome: Fonte da investigação
+* Tipo: fator
+* 1 : Comitê de Mortalidade Materna e/ou Infantil
+* 2 : Visita familiar / Entrevista família
+* 3 : Estabelecimento de saúde / Prontuário
+* 4 : Relacionamento com outros bancos de dados
+* 5 : SVO
+* 6 : IML
+* 7 : Outra fonte
+* 8 : Múltiplas fontes
+* 9 : NA
+
+## DTRECEBIM
+* Nome: Data do recebimento
+* Tipo: date
+
+## ATESTADO
+* Nome: *variável desconhecida*
+* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
+* Tipo: texto
+
+## DTRECORIGA
+* Nome: *variável desconhecida*
+* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
+* Tipo: texto
+
+## CAUSAMAT
+* Nome: *variável desconhecida*
+* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
+* Tipo: texto
+
+## ESCMAEAGR1
+* Nome: *variável desconhecida*
+* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
+* Tipo: texto
+
+## ESCFALAGR1
+* Nome: *variável desconhecida*
+* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
+* Tipo: texto
+
+## STDOEPIDEM
+* Nome: *variável desconhecida*
+* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
+* Tipo: texto
+
+## STDONOVA
+* Nome: *variável desconhecida*
+* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
+* Tipo: texto
+
+## DIFDATA
+* Nome: *variável desconhecida*
+* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
+* Tipo: texto
+
+## NUDIASOBCO
+* Nome: *variável desconhecida*
+* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
+* Tipo: texto
+
+## NUDIASOBIN
+* Nome: *variável desconhecida*
+* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
+* Tipo: texto
+
+## DTCADINV
+* Nome: *variável desconhecida*
+* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
+* Tipo: texto
+
+## TPOBITOCOR
+* Nome: *variável desconhecida*
+* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
+* Tipo: texto
+
+## DTCONINV
+* Nome: *variável desconhecida*
+* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
+* Tipo: texto
+
+## FONTES
+* Nome: *variável desconhecida*
+* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
+* Tipo: texto
+
+## TPRESGINFO
+* Nome: *variável desconhecida*
+* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
+* Tipo: texto
+
+## TPNIVELINV
+* Nome: *variável desconhecida*
+* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
+* Tipo: texto
+
+## NUDIASINF
+* Nome: *variável desconhecida*
+* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
+* Tipo: texto
+
+## DTCADINF
+* Nome: *variável desconhecida*
+* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
+* Tipo: texto
+
+## MORTEPARTO
+* Nome: *variável desconhecida*
+* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
+* Tipo: texto
+
+## DTCONCASO
+* Nome: *variável desconhecida*
+* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
+* Tipo: texto
+
+## FONTESINF
+* Nome: *variável desconhecida*
+* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
+* Tipo: texto
+
+## ALTCAUSA
 * Nome: *variável desconhecida*
 * Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
 * Tipo: fator
