@@ -70,7 +70,7 @@ Os procedimentos seguem os arquivos de definição CNV disponibilizados pelo Dat
 * 1 : Masculino
 * 2 : Feminino
 * 3 : Feminino
-* 0;9 : Ignorado
+* 0;9 : NA
 
 ## UTI_MES_IN
 * Nome: *variável desconhecida*
@@ -334,7 +334,7 @@ Os procedimentos seguem os arquivos de definição CNV disponibilizados pelo Dat
 * 5010 : Organização Internacional
 * 5029 : Representação Diplomática Estrangeira
 * 5037 : Outras Instituições Extraterritoriais
-* 0 : Ignorado
+* 0 : NA
 
 ## GESTAO
 * Nome: Indica o tipo de gestão do hospital
@@ -342,8 +342,7 @@ Os procedimentos seguem os arquivos de definição CNV disponibilizados pelo Dat
 * 0 : Estadual
 * 2 : Estadual plena
 * 1 : Municipal planea assist
-* 3 : Ignorado
-* 4 : Ignorado
+* 3;4 : NA
 
 ## RUBRICA
 * Nome: *variável desconhecida*
@@ -363,10 +362,10 @@ Os procedimentos seguem os arquivos de definição CNV disponibilizados pelo Dat
 ## COD_IDADE
 * Nome: Unidade de medida da idade
 * Tipo: fator
-* 0 : Ignorado
 * 2 : Dias
 * 3 : Meses
 * 4 : Anos
+* 0 : NA
 
 ## IDADE
 * Nome: Idade
@@ -761,7 +760,7 @@ Os procedimentos seguem os arquivos de definição CNV disponibilizados pelo Dat
 * 2 : 1º grau
 * 3 : 2º grau
 * 4 : 3º grau
-* 0;9 : Ignorado
+* 0;9 : NA
 
 ## CONTRACEP1
 * Nome: Tipo de contraceptivo utilizado
@@ -778,7 +777,7 @@ Os procedimentos seguem os arquivos de definição CNV disponibilizados pelo Dat
 * 10 : Hormônio oral
 * 11 : Hormônio injetável
 * 12 : Coito interrompido
-* 0;99 : Ignorado
+* 0;99 : NA
 
 ## CONTRACEP2
 * Nome: Tipo de contraceptivo utilizado
@@ -795,7 +794,7 @@ Os procedimentos seguem os arquivos de definição CNV disponibilizados pelo Dat
 * 10 : Hormônio oral
 * 11 : Hormônio injetável
 * 12 : Coito interrompido
-* 0;99 : Ignorado
+* 0;99 : NA
 
 ## GESTRISCO
 * Nome: Indicador se é gestante de risco
@@ -833,7 +832,7 @@ Os procedimentos seguem os arquivos de definição CNV disponibilizados pelo Dat
 * 4 : Não segurado
 * 5 : Empregado
 * 6 : Empregador
-* 0;9 : Ignorado
+* 0;9 : NA
 
 ## GESTOR_COD
 * Nome: Motivo de autorização da AIH pelo Gestor
@@ -1100,7 +1099,7 @@ Os procedimentos seguem os arquivos de definição CNV disponibilizados pelo Dat
 * 5 : Incentivo - MAC
 * 6 : Média e Alta Complexidade (MAC)
 * 7 : Vigilância em Saúde
-* 0;9 : Ignorado
+* 0;9 : NA
 
 ## FAEC_TP
 * Nome: Subtipo de financiamento FAEC
@@ -1213,7 +1212,7 @@ Os procedimentos seguem os arquivos de definição CNV disponibilizados pelo Dat
 * 3 : Parda
 * 4 : Amarela
 * 5 : Indígena
-* 0;99: Ignorado
+* 0;99: NA
 
 ## ETNIA
 * Nome: Etnia do paciente, se raça cor for indígena
@@ -1482,7 +1481,7 @@ Os procedimentos seguem os arquivos de definição CNV disponibilizados pelo Dat
 * 262 : ZO'E (POTURU)
 * 263 : ZORO (PAGEYN)
 * 264 : ZURUAHA (SOROWAHA, SURUWAHA)
-* 0;9999 : Ignorado
+* 0;9999 : NA
 
 ## SEQUENCIA
 * Nome: Sequencial da AIH na remessa
@@ -1570,60 +1569,60 @@ Os procedimentos seguem os arquivos de definição CNV disponibilizados pelo Dat
 * Tipo: fator
 * 1 : Pré-existente
 * 2 : Adquirido
-* 0 : Ignorado
+* 0 : NA
 
 ## TPDISEC2
 * Nome: Tipo de diagnóstico secundário 2
 * Tipo: fator
 * 1 : Pré-existente
 * 2 : Adquirido
-* 0 : Ignorado
+* 0 : NA
 
 ## TPDISEC3
 * Nome: Tipo de diagnóstico secundário 3
 * Tipo: fator
 * 1 : Pré-existente
 * 2 : Adquirido
-* 0 : Ignorado
+* 0 : NA
 
 ## TPDISEC4
 * Nome: Tipo de diagnóstico secundário 4
 * Tipo: fator
 * 1 : Pré-existente
 * 2 : Adquirido
-* 0 : Ignorado
+* 0 : NA
 
 ## TPDISEC5
 * Nome: Tipo de diagnóstico secundário 5
 * Tipo: fator
 * 1 : Pré-existente
 * 2 : Adquirido
-* 0 : Ignorado
+* 0 : NA
 
 ## TPDISEC6
 * Nome: Tipo de diagnóstico secundário 6
 * Tipo: fator
 * 1 : Pré-existente
 * 2 : Adquirido
-* 0 : Ignorado
+* 0 : NA
 
 ## TPDISEC7
 * Nome: Tipo de diagnóstico secundário 7
 * Tipo: fator
 * 1 : Pré-existente
 * 2 : Adquirido
-* 0 : Ignorado
+* 0 : NA
 
 ## TPDISEC8
 * Nome: Tipo de diagnóstico secundário 8
 * Tipo: fator
 * 1 : Pré-existente
 * 2 : Adquirido
-* 0 : Ignorado
+* 0 : NA
 
 ## TPDISEC9
 * Nome: Tipo de diagnóstico secundário 9
 * Tipo: fator
 * 1 : Pré-existente
 * 2 : Adquirido
-* 0 : Ignorado
+* 0 : NA
