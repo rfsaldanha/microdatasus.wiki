@@ -7,19 +7,19 @@ Os procedimentos seguem os arquivos de definição CNV disponibilizados pelo Dat
 **Como padrão, todos os campos preenchidos como "Não informado" ou "Ignorado" são tratados como NA.**
 
 ## UF_ZI
-* Nome: Município de residência
+* Descrição: Município de residência
 * Tipo: texto
 
 ## ANO_CMPT
-* Nome: Ano de processamento da AIH, formato aaaa
+* Descrição: Ano de processamento da AIH, formato aaaa
 * Tipo: inteiro
 
 ## MES_CMPT
-* Nome: Mês de processamento da AIH, formato mm
+* Descrição: Mês de processamento da AIH, formato mm
 * Tipo: inteiro
 
 ## ESPEC
-* Nome: Especialidade do leito
+* Descrição: Especialidade do leito
 * Tipo: fator
 * 1 : Cirurgia
 * 2 : Obstetrícia
@@ -37,35 +37,35 @@ Os procedimentos seguem os arquivos de definição CNV disponibilizados pelo Dat
 * 14 : Hospital dia (saúde mental)
 
 ## CGC_HOSP
-* Nome: CNPJ do estabelecimento
+* Descrição: CNPJ do estabelecimento
 * Tipo: texto
 
 
 ## N_AIH
-* Nome: Número da AIH
+* Descrição: Número da AIH
 * Tipo: texto
 
 ## IDENT
-* Nome: Identificação do tipo da AIH
+* Descrição: Identificação do tipo da AIH
 * Tipo: fator
 * 1 : Principal
 * 3 : Continuação
 * 5 : Longa permanência
 
 ## CEP
-* Nome: CEP do paciente
+* Descrição: CEP do paciente
 * Tipo: texto
 
 ## MUNIC_RES
-* Nome: Município de residência do paciente
+* Descrição: Município de residência do paciente
 * Tipo: inteiro
 
 ## NASC
-* Nome: Data de nascimento do paciente
+* Descrição: Data de nascimento do paciente
 * Tipo: data
 
 ## SEXO
-* Nome: Sexo do paciente
+* Descrição: Sexo do paciente
 * Tipo: fator
 * 1 : Masculino
 * 2 : Feminino
@@ -73,27 +73,27 @@ Os procedimentos seguem os arquivos de definição CNV disponibilizados pelo Dat
 * 0;9 : NA
 
 ## UTI_MES_IN
-* Nome: *variável desconhecida*
+* Descrição: *variável desconhecida*
 * Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
 * Tipo: inteiro
 
 ## UTI_MES_AN
-* Nome: *variável desconhecida*
+* Descrição: *variável desconhecida*
 * Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
 * Tipo: inteiro
 
 ## UTI_MES_AL
-* Nome: *variável desconhecida*
+* Descrição: *variável desconhecida*
 * Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
 * Tipo: inteiro
 
 ## UTI_MES_TO
-* Nome: *variável desconhecida*
+* Descrição: *variável desconhecida*
 * Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
 * Tipo: inteiro
 
 ## MARCA_UTI
-* Nome: Indica qual o tipo de UTI utilizada pelo paciente
+* Descrição: Indica qual o tipo de UTI utilizada pelo paciente
 * Tipo: fator
 * 0 : Não utilizou UTI
 * 74 : UTI adulto - tipo I
@@ -112,124 +112,124 @@ Os procedimentos seguem os arquivos de definição CNV disponibilizados pelo Dat
 * 1 : Utilizou mais de um tipo de UTI
 
 ## UTI_INT_IN
-* Nome: *variável desconhecida*
+* Descrição: *variável desconhecida*
 * Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
 * Tipo: inteiro
 
 ## UTI_INT_AN
-* Nome: *variável desconhecida*
+* Descrição: *variável desconhecida*
 * Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
 * Tipo: inteiro
 
 ## UTI_INT_AL
-* Nome: *variável desconhecida*
+* Descrição: *variável desconhecida*
 * Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
 * Tipo: inteiro
 
 ## UTI_INT_TO
-* Nome: Quantidade de diárias em unidade intermediária
+* Descrição: Quantidade de diárias em unidade intermediária
 * Tipo: inteiro
 
 ## DIAR_ACOM
-* Nome: Quantidade de diárias de acompanhante
+* Descrição: Quantidade de diárias de acompanhante
 * Tipo: inteiro
 
 ## QT_DIARIAS
-* Nome: Quantidade de diárias
+* Descrição: Quantidade de diárias
 * Tipo: inteiro
 
 ## PROC_SOLIC
-* Nome: Procedimento solicitado
+* Descrição: Procedimento solicitado
 * Tipo: texto
 
 ## PROC_REA
-* Nome: Procedimento realizado
+* Descrição: Procedimento realizado
 * Tipo: texto
 
 ## VAL_SH
-* Nome: Valor de serviços hospitalares
+* Descrição: Valor de serviços hospitalares
 * Tipo: numérico
 
 ## VAL_SP
-* Nome: Valor de serviços profissionais
+* Descrição: Valor de serviços profissionais
 * Tipo: numérico
 
 ## VAL_SADT
-* Nome: *variável desconhecida*
+* Descrição: *variável desconhecida*
 * Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
 * Tipo: numérico
 
 ## VAL_RN
-* Nome: *variável desconhecida*
+* Descrição: *variável desconhecida*
 * Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
 * Tipo: numérico
 
 ## VAL_ACOMP
-* Nome: *variável desconhecida*
+* Descrição: *variável desconhecida*
 * Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
 * Tipo: numérico
 
 ## VAL_ORTP
-* Nome: *variável desconhecida*
+* Descrição: *variável desconhecida*
 * Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
 * Tipo: numérico
 
 ## VAL_SANGUE
-* Nome: *variável desconhecida*
+* Descrição: *variável desconhecida*
 * Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
 * Tipo: numérico
 
 ## VAL_SADTSR
-* Nome: *variável desconhecida*
+* Descrição: *variável desconhecida*
 * Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
 * Tipo: numérico
 
 ## VAL_TRANSP
-* Nome: *variável desconhecida*
+* Descrição: *variável desconhecida*
 * Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
 * Tipo: numérico
 
 ## VAL_OBSANG
-* Nome: *variável desconhecida*
+* Descrição: *variável desconhecida*
 * Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
 * Tipo: numérico
 
 ## VAL_PED1AC
-* Nome: *variável desconhecida*
+* Descrição: *variável desconhecida*
 * Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
 * Tipo: numérico
 
 ## VAL_TOT
-* Nome: Valor total da AIH
+* Descrição: Valor total da AIH
 * Tipo: numérico
 
 ## VAL_UTI
-* Nome: Valor de UTI
+* Descrição: Valor de UTI
 * Tipo: numérico
 
 ## US_TOT
-* Nome: Valor total, em dólar
+* Descrição: Valor total, em dólar
 * Tipo: numérico
 
 ## DT_INTER
-* Nome: Data de internação, no formato aaaammdd
+* Descrição: Data de internação, no formato aaaammdd
 * Tipo: data
 
 ## DT_SAIDA
-* Nome: Data de saíde, no formato aaaammdd
+* Descrição: Data de saíde, no formato aaaammdd
 * Tipo: data
 
 ## DIAG_PRINC
-* Nome: Código de diagnóstico principal (CID10)
+* Descrição: Código de diagnóstico principal (CID10)
 * Tipo: texto
 
 ## DIAG_SECUN
-* Nome: Código de diagnóstico secundário (CID10)
+* Descrição: Código de diagnóstico secundário (CID10)
 * Nota: Preenchido com zeros a partir de janeiro de 2015
 * Tipo: texto
 
 ## COBRANCA
-* Nome: Motivo de saída/permanência
+* Descrição: Motivo de saída/permanência
 * Tipo: fator
 * 11 : Alta curado
 * 12 : Alta melhorado
@@ -264,7 +264,7 @@ Os procedimentos seguem os arquivos de definição CNV disponibilizados pelo Dat
 * 67 : Óbito da mãe/puérpera e permanência recém-nascido
 
 ## NAT_JUR
-* Nome: Natureza jurídica do estabelecimento, conforme a Comissão Nacional de Classificação - CONCLA
+* Descrição: Natureza jurídica do estabelecimento, conforme a Comissão Nacional de Classificação - CONCLA
 * Tipo: fator
 * 1015 : Órgão Público do Poder Executivo Federal
 * 1023 : Órgão Público do Poder Exec Estadual ou Distr Fed
@@ -337,7 +337,7 @@ Os procedimentos seguem os arquivos de definição CNV disponibilizados pelo Dat
 * 0 : NA
 
 ## GESTAO
-* Nome: Indica o tipo de gestão do hospital
+* Descrição: Indica o tipo de gestão do hospital
 * Tipo: fator
 * 0 : Estadual
 * 2 : Estadual plena
@@ -345,22 +345,22 @@ Os procedimentos seguem os arquivos de definição CNV disponibilizados pelo Dat
 * 3;4 : NA
 
 ## RUBRICA
-* Nome: *variável desconhecida*
+* Descrição: *variável desconhecida*
 * Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
 * Tipo: numérico
 
 ## IND_VDRL
-* Nome: Indica exame VDRL
+* Descrição: Indica exame VDRL
 * Tipo: fator
 * 0 : Não
 * 1 : Sim
 
 ## MUNIC_MOV
-* Nome: Município do estabelecimento
+* Descrição: Município do estabelecimento
 * Tipo: inteiro
 
 ## COD_IDADE
-* Nome: Unidade de medida da idade
+* Descrição: Unidade de medida da idade
 * Tipo: fator
 * 2 : Dias
 * 3 : Meses
@@ -368,21 +368,21 @@ Os procedimentos seguem os arquivos de definição CNV disponibilizados pelo Dat
 * 0 : NA
 
 ## IDADE
-* Nome: Idade
+* Descrição: Idade
 * Tipo: inteiro
 
 ## DIAS_PERM
-* Nome: Dias de permanência
+* Descrição: Dias de permanência
 * Tipo: inteiro
 
 ## MORTE
-* Nome: Indica óbito
+* Descrição: Indica óbito
 * Tipo: fator
 * 0 : Não
 * 1 : Sim
 
 ## NACIONAL
-* Nome: Nacionalidade do paciente
+* Descrição: Nacionalidade do paciente
 * Tipo: fator
 * 170 : Abissinia
 * 171 : Acores
@@ -719,12 +719,12 @@ Os procedimentos seguem os arquivos de definição CNV disponibilizados pelo Dat
 * 239 : Zimbabwe
 
 ## NUM_PROC
-* Nome: *variável desconhecida*
+* Descrição: *variável desconhecida*
 * Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
 * Tipo: numérico
 
 ## CAR_INT
-* Nome: Caráter da internação
+* Descrição: Caráter da internação
 * Tipo: fator
 * 1 : Eletivo
 * 2 : Urgência
@@ -734,27 +734,27 @@ Os procedimentos seguem os arquivos de definição CNV disponibilizados pelo Dat
 * 6 : Out tp lesões e envenen por agent quím físicos
 
 ## TOT_PT_SP
-* Nome: *variável desconhecida*
+* Descrição: *variável desconhecida*
 * Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
 * Tipo: numérico
 
 ## CPF_AUT
-* Nome: *variável desconhecida*
+* Descrição: *variável desconhecida*
 * Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
 * Tipo: numérico
 
 ## HOMONIMO
-* Nome: Indicador se o paciente da AIH é homônimo de outra AIH
+* Descrição: Indicador se o paciente da AIH é homônimo de outra AIH
 * Tipo: fator
 * 0 : Não
 * 1 : Sim
 
 ## NUM_FILHOS
-* Nome: Número de filhos do paciente
+* Descrição: Número de filhos do paciente
 * Tipo: inteiro
 
 ## INSTRU
-* Nome: Grau de instrução do paciente
+* Descrição: Grau de instrução do paciente
 * Tipo: fator
 * 1 : Analfabeto
 * 2 : 1º grau
@@ -763,7 +763,7 @@ Os procedimentos seguem os arquivos de definição CNV disponibilizados pelo Dat
 * 0;9 : NA
 
 ## CONTRACEP1
-* Nome: Tipo de contraceptivo utilizado
+* Descrição: Tipo de contraceptivo utilizado
 * Tipo: fator
 * 1: LAM
 * 2 : Ogino Kaus
@@ -780,7 +780,7 @@ Os procedimentos seguem os arquivos de definição CNV disponibilizados pelo Dat
 * 0;99 : NA
 
 ## CONTRACEP2
-* Nome: Tipo de contraceptivo utilizado
+* Descrição: Tipo de contraceptivo utilizado
 * Tipo: fator
 * 1: LAM
 * 2 : Ogino Kaus
@@ -797,17 +797,17 @@ Os procedimentos seguem os arquivos de definição CNV disponibilizados pelo Dat
 * 0;99 : NA
 
 ## GESTRISCO
-* Nome: Indicador se é gestante de risco
+* Descrição: Indicador se é gestante de risco
 * Tipo: fator
 * 0 : Não
 * 1 : Sim
 
 ## INSC_PN
-* Nome: Número da gestante no pré-natal
+* Descrição: Número da gestante no pré-natal
 * Tipo: texto
 
 ## SEQ_AIH5
-* Nome: Sequencial de longa permanência (AIH tipo 5)
+* Descrição: Sequencial de longa permanência (AIH tipo 5)
 * Tipo: fator
 * 0 : Sequencial zerado
 * 1 : Seq 1
@@ -816,15 +816,15 @@ Os procedimentos seguem os arquivos de definição CNV disponibilizados pelo Dat
 * 4;999 : NA
 
 ## CBOR
-* Nome: Ocupação do paciente, segundo a Classificação Brasileira de Ocupações - CBO 
+* Descrição: Ocupação do paciente, segundo a Classificação Brasileira de Ocupações - CBO 
 * Tipo: texto
 
 ## CNAER
-* Nome: Código de acidente de trabalho
+* Descrição: Código de acidente de trabalho
 * Tipo: texto
 
 ## VINCPREV
-* Nome: Vínculo com a previdência
+* Descrição: Vínculo com a previdência
 * Tipo: fator
 * 1 : Autônomo
 * 2 : Desempregado
@@ -835,7 +835,7 @@ Os procedimentos seguem os arquivos de definição CNV disponibilizados pelo Dat
 * 0;9 : NA
 
 ## GESTOR_COD
-* Nome: Motivo de autorização da AIH pelo Gestor
+* Descrição: Motivo de autorização da AIH pelo Gestor
 * Tipo: fator
 * 1 : TEMPO DE PERMANENCIA
 * 2 : IDADE MENOR
@@ -1050,48 +1050,48 @@ Os procedimentos seguem os arquivos de definição CNV disponibilizados pelo Dat
 * 243 : CNS E TELEFONE E CBO E QTD E ID. MAIOR E PERM. MENOR
 
 ## GESTOR_TP
-* Nome: Tipo de gestor
+* Descrição: Tipo de gestor
 * Tipo: inteiro
 
 ## GESTOR_CPF
-* Nome: Número do CPF do gestor
+* Descrição: Número do CPF do gestor
 * Tipo: inteiro
 
 ## GESTOR_DT
-* Nome: Data de autorização do gestor, formato aaaammdd
+* Descrição: Data de autorização do gestor, formato aaaammdd
 * Tipo: data
 
 ## CNES
-* Nome: Código CNES do hospital
+* Descrição: Código CNES do hospital
 * Tipo: texto
 
 ## CNPJ_MANT
-* Nome: CNPJ da mantenedora
+* Descrição: CNPJ da mantenedora
 * Tipo: texto
 
 ## INFEHOSP
-* Nome: Status de infecção hospitalar
+* Descrição: Status de infecção hospitalar
 * Tipo: fator
 * 0 : Não
 * 1 : Sim
 
 ## CID_ASSO
-* Nome: CID causa
+* Descrição: CID causa
 * Tipo: texto
 
 ## CID_MORTE
-* Nome: CID da morte
+* Descrição: CID da morte
 * Tipo: texto
 
 ## COMPLEX
-* Nome: Complexidade
+* Descrição: Complexidade
 * Tipo: fator
 * 1 : Atenção básica
 * 2 : Média complexidade
 * 3 : Alta complexidade
 
 ## FINANC
-* Nome: Tipo de financiamento
+* Descrição: Tipo de financiamento
 * Tipo: fator
 * 1 : Atenção Básica (PAB)
 * 2 : Assistência Farmacêutica
@@ -1102,7 +1102,7 @@ Os procedimentos seguem os arquivos de definição CNV disponibilizados pelo Dat
 * 0;9 : NA
 
 ## FAEC_TP
-* Nome: Subtipo de financiamento FAEC
+* Descrição: Subtipo de financiamento FAEC
 * Tipo: fator
 * 10000 : Atenção Básica (PAB)
 * 20000 : Assistência Farmacêutica
@@ -1182,7 +1182,7 @@ Os procedimentos seguem os arquivos de definição CNV disponibilizados pelo Dat
 * 80000 : Gestão do SUS
 
 ## REGCT
-* Nome: Regra contratual
+* Descrição: Regra contratual
 * Tipo: fator
 * 7100 : TABELA DE NAO GERACAO DE CREDITO POR PRODUCAO NA INTERNACAO E/OU AMBULATORIO
 * 7101 : ESTABELECIMENTO DE SAUDE SEM GERACAO DE CREDITO NA MEDIA COMPLEXIDADE AMBULATORIAL
@@ -1205,7 +1205,7 @@ Os procedimentos seguem os arquivos de definição CNV disponibilizados pelo Dat
 * 0 : Sem regra contratual
 
 ## RACA_COR
-* Nome: Raça/cor do paciente
+* Descrição: Raça/cor do paciente
 * Tipo: fator
 * 1 : Branca
 * 2 : Preta
@@ -1215,7 +1215,7 @@ Os procedimentos seguem os arquivos de definição CNV disponibilizados pelo Dat
 * 0;99: NA
 
 ## ETNIA
-* Nome: Etnia do paciente, se raça cor for indígena
+* Descrição: Etnia do paciente, se raça cor for indígena
 * Tipo: fator
 * 1 : ACONA (WAKONAS, NACONAS, JAKONA, ACORA�NES)
 * 2 : AIKANA (AIKANA, MAS SAKA,TUBARAO)
@@ -1484,43 +1484,43 @@ Os procedimentos seguem os arquivos de definição CNV disponibilizados pelo Dat
 * 0;9999 : NA
 
 ## SEQUENCIA
-* Nome: Sequencial da AIH na remessa
+* Descrição: Sequencial da AIH na remessa
 * Tipo: texto
 
 ## REMESSA
-* Nome: Número da remessa
+* Descrição: Número da remessa
 * Tipo: texto
 
 ## AUD_JUST
-* Nome: Justificativa do auditor para aceitação da AIH sem o número do Cartão Nacional de Saúde
+* Descrição: Justificativa do auditor para aceitação da AIH sem o número do Cartão Nacional de Saúde
 * Tipo: texto
 
 ## SIS_JUST
-* Nome: Justificativa do estabelecimento para aceitação da AIH sem o número do Cartão Nacional de Saúde
+* Descrição: Justificativa do estabelecimento para aceitação da AIH sem o número do Cartão Nacional de Saúde
 * Tipo: texto
 
 ## VAL_SH_FED
-* Nome: Valor do complemento federal de serviços hospitalares. Está incluído no valor total da AIH
+* Descrição: Valor do complemento federal de serviços hospitalares. Está incluído no valor total da AIH
 * Tipo: numérico
 
 ## VAL_SP_FED
-* Nome: Valor do complemento federal de serviços federais. Está incluído no valor total da AIH
+* Descrição: Valor do complemento federal de serviços federais. Está incluído no valor total da AIH
 * Tipo: numérico
 
 ## VAL_SH_GES
-* Nome: Valor do complemento do gestor (estadual ou municipal) de serviços hospitalares. Está incluído no valor total da AIH
+* Descrição: Valor do complemento do gestor (estadual ou municipal) de serviços hospitalares. Está incluído no valor total da AIH
 * Tipo: numérico
 
 ## VAL_SP_GES
-* Nome: Valor do complemento do gestir (estadual ou municipal) de serviços profissionais. Está incluído no valor total da AIH
+* Descrição: Valor do complemento do gestir (estadual ou municipal) de serviços profissionais. Está incluído no valor total da AIH
 * Tipo: numérico
 
 ## VAL_UCI
-* Nome: Valor de UCI
+* Descrição: Valor de UCI
 * Tipo: numérico
 
 ## MARCA_UCI
-* Nome: Tipo de UCI utilizada pelo paciente
+* Descrição: Tipo de UCI utilizada pelo paciente
 * Tipo: fator
 * 0 : Não utilizou UCI
 * 1 : Unidade de cuidados intermed neonatal convencional
@@ -1529,99 +1529,99 @@ Os procedimentos seguem os arquivos de definição CNV disponibilizados pelo Dat
 * 88 : Utilizou dois tipos de leitos UCI
 
 ## DIAGSEC1
-* Nome: Diagnóstico secundário 1
+* Descrição: Diagnóstico secundário 1
 * Tipo: texto
 
 ## DIAGSEC2
-* Nome: Diagnóstico secundário 2
+* Descrição: Diagnóstico secundário 2
 * Tipo: texto
 
 ## DIAGSEC3
-* Nome: Diagnóstico secundário 3
+* Descrição: Diagnóstico secundário 3
 * Tipo: texto
 
 ## DIAGSEC4
-* Nome: Diagnóstico secundário 4
+* Descrição: Diagnóstico secundário 4
 * Tipo: texto
 
 ## DIAGSEC5
-* Nome: Diagnóstico secundário 5
+* Descrição: Diagnóstico secundário 5
 * Tipo: texto
 
 ## DIAGSEC6
-* Nome: Diagnóstico secundário 6
+* Descrição: Diagnóstico secundário 6
 * Tipo: texto
 
 ## DIAGSEC7
-* Nome: Diagnóstico secundário 7
+* Descrição: Diagnóstico secundário 7
 * Tipo: texto
 
 ## DIAGSEC8
-* Nome: Diagnóstico secundário 8
+* Descrição: Diagnóstico secundário 8
 * Tipo: texto
 
 ## DIAGSEC9
-* Nome: Diagnóstico secundário 9
+* Descrição: Diagnóstico secundário 9
 * Tipo: texto
 
 ## TPDISEC1
-* Nome: Tipo de diagnóstico secundário 1
+* Descrição: Tipo de diagnóstico secundário 1
 * Tipo: fator
 * 1 : Pré-existente
 * 2 : Adquirido
 * 0 : NA
 
 ## TPDISEC2
-* Nome: Tipo de diagnóstico secundário 2
+* Descrição: Tipo de diagnóstico secundário 2
 * Tipo: fator
 * 1 : Pré-existente
 * 2 : Adquirido
 * 0 : NA
 
 ## TPDISEC3
-* Nome: Tipo de diagnóstico secundário 3
+* Descrição: Tipo de diagnóstico secundário 3
 * Tipo: fator
 * 1 : Pré-existente
 * 2 : Adquirido
 * 0 : NA
 
 ## TPDISEC4
-* Nome: Tipo de diagnóstico secundário 4
+* Descrição: Tipo de diagnóstico secundário 4
 * Tipo: fator
 * 1 : Pré-existente
 * 2 : Adquirido
 * 0 : NA
 
 ## TPDISEC5
-* Nome: Tipo de diagnóstico secundário 5
+* Descrição: Tipo de diagnóstico secundário 5
 * Tipo: fator
 * 1 : Pré-existente
 * 2 : Adquirido
 * 0 : NA
 
 ## TPDISEC6
-* Nome: Tipo de diagnóstico secundário 6
+* Descrição: Tipo de diagnóstico secundário 6
 * Tipo: fator
 * 1 : Pré-existente
 * 2 : Adquirido
 * 0 : NA
 
 ## TPDISEC7
-* Nome: Tipo de diagnóstico secundário 7
+* Descrição: Tipo de diagnóstico secundário 7
 * Tipo: fator
 * 1 : Pré-existente
 * 2 : Adquirido
 * 0 : NA
 
 ## TPDISEC8
-* Nome: Tipo de diagnóstico secundário 8
+* Descrição: Tipo de diagnóstico secundário 8
 * Tipo: fator
 * 1 : Pré-existente
 * 2 : Adquirido
 * 0 : NA
 
 ## TPDISEC9
-* Nome: Tipo de diagnóstico secundário 9
+* Descrição: Tipo de diagnóstico secundário 9
 * Tipo: fator
 * 1 : Pré-existente
 * 2 : Adquirido
