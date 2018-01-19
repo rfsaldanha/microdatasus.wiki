@@ -7,39 +7,39 @@ Os procedimentos seguem os arquivos de definição CNV disponibilizados pelo Dat
 **Como padrão, todos os campos preenchidos como "Não informado" ou "Ignorado" são tratados como NA.**
 
 ## NUMERODN
-* Nome: Número da Declaração de Nascimento (DN), sequencial pelo código da UF informante e por ano.
+* Descrição: Número da Declaração de Nascimento (DN), sequencial pelo código da UF informante e por ano.
 * Tipo: inteiro
 
 ## CODINST
-* Nome: *variável desconhecida*
+* Descrição: *variável desconhecida*
 * Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
 * Tipo: inteiro
 
 ## ORIGEM
-* Nome: *variável desconhecida*
+* Descrição: *variável desconhecida*
 * Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
 * Tipo: inteiro
 
 ## NUMERODV
-* Nome: *variável desconhecida*
+* Descrição: *variável desconhecida*
 * Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
 * Tipo: inteiro
 
 ## PREFIXODN
-* Nome: *variável desconhecida*
+* Descrição: *variável desconhecida*
 * Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
 * Tipo: inteiro
 
 ## CODESTAB
-* Nome: Código do estabelecimento de saúde.
+* Descrição: Código do estabelecimento de saúde.
 * Tipo: texto
 
 ## CODMUNNASC
-* Nome: Código do município de ocorrência.
+* Descrição: Código do município de ocorrência.
 * Tipo: inteiro
 
 ## LOCNASC
-* Nome: Local de ocorrência do nascimento
+* Descrição: Local de ocorrência do nascimento
 * Tipo: fator
 * 1 : Hospital
 * 2 : Outro estabelecimento de saúde
@@ -48,12 +48,12 @@ Os procedimentos seguem os arquivos de definição CNV disponibilizados pelo Dat
 * 0;5;6;7;8;9 : NA
 
 ## IDADEMAE
-* Nome: Idade da mãe em anos.
+* Descrição: Idade da mãe em anos.
 * Tipo: inteiro
 * 0;99 : NA
 
 ## ESTCIVMAE
-* Nome: Estado civil
+* Descrição: Estado civil
 * Tipo: fator
 * 1 : Solteira
 * 2 : Casada
@@ -63,7 +63,7 @@ Os procedimentos seguem os arquivos de definição CNV disponibilizados pelo Dat
 * 0;6;7;8;9 : NA
 
 ## ESCMAE
-* Nome: Escolaridade, anos de estudo concluídos
+* Descrição: Escolaridade, anos de estudo concluídos
 * Tipo: fator
 * 1 : Nenhum
 * 2 : 1 a 3 anos
@@ -74,25 +74,25 @@ Os procedimentos seguem os arquivos de definição CNV disponibilizados pelo Dat
 * 6;7;9 : NA
 
 ## CODOCUPMAE
-* Nome: Ocupação, conforme a Classificação Brasileira de Ocupações (CBO-2002)
+* Descrição: Ocupação, conforme a Classificação Brasileira de Ocupações (CBO-2002)
 * Tipo: texto
 
 ## QTDFILVIVO
-* Nome: Número de filhos vivos
+* Descrição: Número de filhos vivos
 * Tipo: inteiro
 * 99 : NA
 
 ## QTDFILMORT
-* Nome: Número de filhos mortos
+* Descrição: Número de filhos mortos
 * Tipo: inteiro
 * 99 : NA
 
 ## CODMUNRES
-* Nome: Município de residência da mãe
+* Descrição: Município de residência da mãe
 * Tipo: inteiro
 
 ## GESTACAO
-* Nome: Semanas de gestação
+* Descrição: Semanas de gestação
 * Tipo: fator
 * 1 : Menos de 22 semanas
 * 2 : 22 a 27 semanas
@@ -103,7 +103,7 @@ Os procedimentos seguem os arquivos de definição CNV disponibilizados pelo Dat
 * 0;7;8;9 : NA
 
 ## GRAVIDEZ
-* Nome: Tipo de gravidez
+* Descrição: Tipo de gravidez
 * Tipo: fator
 * 1 : Única
 * 2: Dupla
@@ -111,14 +111,14 @@ Os procedimentos seguem os arquivos de definição CNV disponibilizados pelo Dat
 * 0;4;5;6;7;8;9 : NA
 
 ## PARTO
-* Nome: Tipo de parto
+* Descrição: Tipo de parto
 * Tipo: fator
 * 1 : Vaginal
 * 2 : Cesáreo
 * 0;3;4;5;6;7;8;9 : NA
 
 ## CONSULTAS
-* Nome: Número de consultas de pré-natal
+* Descrição: Número de consultas de pré-natal
 * Tipo: fator
 * 1 : Nenhuma
 * 2 : 1 a 3 vezes
@@ -127,32 +127,32 @@ Os procedimentos seguem os arquivos de definição CNV disponibilizados pelo Dat
 * 0;5;6;7;8;9 : NA
 
 ## DTNASC
-* Nome: Data do nascimento
+* Descrição: Data do nascimento
 * Tipo: data
 
 ## HORANASC
-* Nome: Hora do nascimento
+* Descrição: Hora do nascimento
 * Tipo: texto
 
 ## SEXO
-* Nome: Sexo
+* Descrição: Sexo
 * Tipo: fator
 * 1 : Masculino
 * 2 : Feminino
 * 0;9 : NA
 
 ## APGAR1
-* Nome: APGAR no primeiro minuto
+* Descrição: APGAR no primeiro minuto
 * Tipo: numérico
 * 99 : NA
 
 ## APGAR5
-* Nome: APGAR no quinto minuto
+* Descrição: APGAR no quinto minuto
 * Tipo: numérico
 * 99 : NA
 
 ## RACACOR
-* Nome: Raça/cor
+* Descrição: Raça/cor
 * Tipo: fator
 * 1 : Branca
 * 2 : Preta
@@ -161,80 +161,80 @@ Os procedimentos seguem os arquivos de definição CNV disponibilizados pelo Dat
 * 5 : Indígena
 
 ## PESO
-* Nome: Peso ao nascer, em gramas
+* Descrição: Peso ao nascer, em gramas
 * Tipo: numérico
 
 ## IDANOMAL
-* Nome: Anomalia congênita
+* Descrição: Anomalia congênita
 * Tipo: fator
 * 1 : Sim
 * 2 : Não
 * 3;4;5;6;7;8;9 : NA
 
 ## DTCADASTRO
-* Nome: Data de cadastramento no sistema
+* Descrição: Data de cadastramento no sistema
 * Tipo: data
 
 ## CODANOMAL
-* Nome: Código de malformação congênita ou anomalia cromossômica, de acordo com a CID-10
+* Descrição: Código de malformação congênita ou anomalia cromossômica, de acordo com a CID-10
 * Tipo: texto
 
 ## NUMEROLOTE
-* Nome: *variável desconhecida*
+* Descrição: *variável desconhecida*
 * Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
 * Tipo: texto
 
 ## VERSAOSIST
-* Nome: *variável desconhecida*
+* Descrição: *variável desconhecida*
 * Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
 * Tipo: texto
 
 ## DTRECEBIM
-* Nome: Data de recebimento no nível central, data da última atualização do registro
+* Descrição: Data de recebimento no nível central, data da última atualização do registro
 * Tipo: data
 
 ## DIFDATA
-* Nome: *variável desconhecida*
+* Descrição: *variável desconhecida*
 * Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
 * Tipo: inteiro
 
 ## DTRECORIG
-* Nome: *variável desconhecida*
+* Descrição: *variável desconhecida*
 * Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
 * Tipo: data
 
 ## NATURALMAE
-* Nome: *variável desconhecida*
+* Descrição: *variável desconhecida*
 * Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
 * Tipo: inteiro
 
 ## CODMUNNATU
-* Nome: *variável desconhecida*
+* Descrição: *variável desconhecida*
 * Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
 * Tipo: inteiro
 
 ## CODUFNATU
-* Nome: *variável desconhecida*
+* Descrição: *variável desconhecida*
 * Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
 * Tipo: inteiro
 
 ## ESCMAE2010
-* Nome: *variável desconhecida*
+* Descrição: *variável desconhecida*
 * Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
 * Tipo: inteiro
 
 ## SERIESCMAE
-* Nome: *variável desconhecida*
+* Descrição: *variável desconhecida*
 * Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
 * Tipo: inteiro
 
 ## DTNASCMAE
-* Nome: *variável desconhecida*
+* Descrição: *variável desconhecida*
 * Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
 * Tipo: data
 
 ## RACACORMAE
-* Nome: *variável desconhecida*
+* Descrição: *variável desconhecida*
 * Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
 * Tipo: fator
 * 1 : Branca
@@ -244,111 +244,111 @@ Os procedimentos seguem os arquivos de definição CNV disponibilizados pelo Dat
 * 5 : Indígena
 
 ## QTDGESTANT
-* Nome: *variável desconhecida*
+* Descrição: *variável desconhecida*
 * Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
 * Tipo: inteiro
 
 ## QTDPARTNOR
-* Nome: *variável desconhecida*
+* Descrição: *variável desconhecida*
 * Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
 * Tipo: inteiro
 
 ## QTDPARTCES
-* Nome: *variável desconhecida*
+* Descrição: *variável desconhecida*
 * Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
 * Tipo: inteiro
 
 ## IDADEPAI
-* Nome: *variável desconhecida*
+* Descrição: *variável desconhecida*
 * Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
 * Tipo: inteiro
 
 ## DTULTMENST
-* Nome: *variável desconhecida*
+* Descrição: *variável desconhecida*
 * Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
 * Tipo: data
 
 ## SEMAGESTAC
-* Nome: *variável desconhecida*
+* Descrição: *variável desconhecida*
 * Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
 * Tipo: inteiro
 
 ## TPMETESTIM
-* Nome: *variável desconhecida*
+* Descrição: *variável desconhecida*
 * Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
 * Tipo: inteiro
 
 ## CONSPRENAT
-* Nome: *variável desconhecida*
+* Descrição: *variável desconhecida*
 * Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
 * Tipo: inteiro
 
 ## MESPRENAT
-* Nome: *variável desconhecida*
+* Descrição: *variável desconhecida*
 * Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
 * Tipo: inteiro
 
 ## TPAPRESENT
-* Nome: *variável desconhecida*
+* Descrição: *variável desconhecida*
 * Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
 * Tipo: inteiro
 
 ## STTRABPART
-* Nome: *variável desconhecida*
+* Descrição: *variável desconhecida*
 * Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
 * Tipo: inteiro
 
 ## STCESPARTO
-* Nome: *variável desconhecida*
+* Descrição: *variável desconhecida*
 * Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
 * Tipo: inteiro
 
 ## TPNASCASSI
-* Nome: *variável desconhecida*
+* Descrição: *variável desconhecida*
 * Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
 * Tipo: inteiro
 
 ## TPFUNCRESP
-* Nome: *variável desconhecida*
+* Descrição: *variável desconhecida*
 * Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
 * Tipo: inteiro
 
 ## TPDOCRESP
-* Nome: *variável desconhecida*
+* Descrição: *variável desconhecida*
 * Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
 * Tipo: inteiro
 
 ## DTDECLARAC
-* Nome: *variável desconhecida*
+* Descrição: *variável desconhecida*
 * Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
 * Tipo: inteiro
 
 ## ESCMAEAGR1
-* Nome: *variável desconhecida*
+* Descrição: *variável desconhecida*
 * Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
 * Tipo: inteiro
 
 ## TPROBSON
-* Nome: *variável desconhecida*
+* Descrição: *variável desconhecida*
 * Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
 * Tipo: inteiro
 
 ## STDNEPIDEM
-* Nome: *variável desconhecida*
+* Descrição: *variável desconhecida*
 * Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
 * Tipo: inteiro
 
 ## STDNNOVA
-* Nome: *variável desconhecida*
+* Descrição: *variável desconhecida*
 * Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
 * Tipo: inteiro
 
 ## CODPAISRES
-* Nome: *variável desconhecida*
+* Descrição: *variável desconhecida*
 * Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
 * Tipo: inteiro
 
 ## PARIDADE
-* Nome: *variável desconhecida*
+* Descrição: *variável desconhecida*
 * Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
 * Tipo: inteiro
