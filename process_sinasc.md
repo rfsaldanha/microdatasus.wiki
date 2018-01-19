@@ -5,7 +5,7 @@ A função `process_sinasc ` é responsável pelo pré-processamento dos dados d
 ## Exemplos de uso
 
 ```r
-dados <- process_sinasc(dados)
+dados <- fetch_datasus(year_start = 2011, year_end = 2011, uf = "RJ", information_system = "SINASC")
 dados <- process_sinasc(dados, municipality_data = FALSE)
 ```
 
