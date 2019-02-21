@@ -1,6 +1,6 @@
 ## Objetivo
 
-A função `process_sinasc ` é responsável pelo pré-processamento dos dados do SINASC baixados do DataSUS através da função `fetch_datasus`.
+A função `process_sih ` é responsável pelo pré-processamento dos dados do SINASC baixados do DataSUS através da função `fetch_datasus`.
 
 ## Exemplo de uso
 
