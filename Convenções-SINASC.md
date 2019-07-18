@@ -219,9 +219,16 @@ Os procedimentos seguem os arquivos de definição CNV disponibilizados pelo Dat
 * Tipo: inteiro
 
 ## ESCMAE2010
-* Descrição: *variável desconhecida*
-* Nota: A documentação do DataSUS não especifica ou detalha o significado desta variável.
-* Tipo: inteiro
+* Descrição: Escolaridade da mãe classificada a partir de 2010
+* Tipo: fator
+* 0: Sem escolaridade
+* 1: Fundamental 1 (1ª a 4ª série)
+* 2: FUndamental 2 (5ª a 8ª série)
+* 3: Médio (antigo 2º grau)
+* 4: Superior Incompleto
+* 5: Superior completo
+* 9: Ignorado
+* Nota: Conferido pela SEMUS de Vitória-ES
 
 ## SERIESCMAE
 * Descrição: *variável desconhecida*
